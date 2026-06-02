@@ -1,0 +1,563 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CatWand Prototype</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #18201b;
+      --muted: #657167;
+      --panel: rgba(255, 255, 255, 0.82);
+      --line: rgba(24, 32, 27, 0.12);
+      --accent: #2f7d62;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      overflow: hidden;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+      color: var(--ink);
+      background:
+        linear-gradient(90deg, rgba(24, 32, 27, 0.045) 1px, transparent 1px),
+        linear-gradient(rgba(24, 32, 27, 0.045) 1px, transparent 1px),
+        linear-gradient(135deg, #f7f5ee 0%, #e8f0ec 52%, #f4eee2 100%);
+      background-size: 36px 36px, 36px 36px, auto;
+    }
+
+    .hud {
+      position: fixed;
+      left: 24px;
+      top: 24px;
+      z-index: 10;
+      width: min(380px, calc(100vw - 48px));
+      padding: 16px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--panel);
+      backdrop-filter: blur(18px);
+      box-shadow: 0 20px 60px rgba(51, 45, 36, 0.14);
+    }
+
+    .hud h1 {
+      margin: 0 0 8px;
+      font-size: 18px;
+      line-height: 1.25;
+      font-weight: 700;
+      letter-spacing: 0;
+    }
+
+    .hud p {
+      margin: 0 0 14px;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.55;
+    }
+
+    .readout {
+      display: grid;
+      grid-template-columns: 92px 1fr;
+      gap: 8px 10px;
+      align-items: center;
+      font-size: 12px;
+    }
+
+    .readout span:nth-child(odd) {
+      color: var(--muted);
+    }
+
+    .bar {
+      height: 8px;
+      border-radius: 999px;
+      background: rgba(24, 32, 27, 0.1);
+      overflow: hidden;
+    }
+
+    .bar i {
+      display: block;
+      width: 0%;
+      height: 100%;
+      border-radius: inherit;
+      background: var(--accent);
+      transition: width 80ms linear;
+    }
+
+    .stage {
+      position: fixed;
+      inset: 0;
+      display: grid;
+      place-items: center;
+      cursor: none;
+      user-select: none;
+    }
+
+    .cat {
+      position: relative;
+      width: min(42vw, 420px);
+      aspect-ratio: 834 / 1112;
+      transform-origin: 50% 62%;
+      filter: drop-shadow(0 22px 26px rgba(42, 37, 30, 0.12));
+    }
+
+    .cat img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      opacity: 0;
+      will-change: opacity;
+    }
+
+    .wand {
+      position: fixed;
+      left: 0;
+      top: 0;
+      z-index: 8;
+      width: 18px;
+      height: 18px;
+      border: 2px solid rgba(47, 125, 98, 0.9);
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.65);
+      box-shadow: 0 0 0 8px rgba(47, 125, 98, 0.12), 0 8px 20px rgba(47, 125, 98, 0.2);
+      pointer-events: none;
+      transform: translate(-50%, -50%);
+    }
+
+    .wand::after {
+      content: "";
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      width: 80px;
+      height: 2px;
+      border-radius: 999px;
+      background: rgba(47, 125, 98, 0.55);
+      transform: translate(4px, -1px) rotate(-24deg);
+      transform-origin: left center;
+    }
+
+    .hint {
+      position: fixed;
+      right: 22px;
+      bottom: 18px;
+      color: rgba(24, 32, 27, 0.56);
+      font-size: 12px;
+    }
+
+    @media (max-width: 720px) {
+      .hud {
+        left: 14px;
+        top: 14px;
+      }
+
+      .cat {
+        width: min(76vw, 360px);
+      }
+    }
+  </style>
+</head>
+<body>
+  <section class="hud" aria-label="调试信息">
+    <h1>CatWand Prototype</h1>
+    <p>移动鼠标来模拟逗猫棒。当前是 full-frame / no cutout 版本，优先保留猫咪完整画面并去掉重影。</p>
+    <div class="readout">
+      <span>当前主帧</span><strong id="poseName">loading</strong>
+      <span>影响强度</span><div class="bar"><i id="influenceBar"></i></div>
+      <span>目标时间</span><code id="angleText">--</code>
+      <span>混合权重</span><code id="weightText">--</code>
+    </div>
+  </section>
+
+  <main class="stage" id="stage">
+    <div class="cat" id="cat" aria-label="会跟随鼠标看向逗猫棒的猫咪"></div>
+  </main>
+
+  <div class="wand" id="wand" aria-hidden="true"></div>
+  <div class="hint">按空格键隐藏/显示调试面板</div>
+
+  <script>
+    const cat = document.getElementById("cat");
+    const wand = document.getElementById("wand");
+    const poseName = document.getElementById("poseName");
+    const influenceBar = document.getElementById("influenceBar");
+    const angleText = document.getElementById("angleText");
+    const weightText = document.getElementById("weightText");
+
+    let config = null;
+    let images = new Map();
+    let defaultPose = null;
+    let pointer = { x: window.innerWidth / 2, y: window.innerHeight / 2 - 180 };
+    let pointerMotion = {
+      lastX: pointer.x,
+      lastY: pointer.y,
+      lastMoveAt: performance.now(),
+      speed: 0,
+      lastFastAt: -Infinity,
+      state: "follow",
+      previousState: "follow"
+    };
+    let smooth = { x: 0, y: 0, influence: 0, time: 0 };
+    let frozen = null;
+    let currentPose = null;
+    let lockedTrackSegment = null;
+    let currentTrackSegment = null;
+    let lastFrameSwitchAt = 0;
+    let hudVisible = true;
+    const FRAME_HOLD_MS = 16;
+    const FAST_POINTER_SPEED = 3000;
+    const STABLE_MS = 70;
+    const TRACK_SWITCH_MARGIN = 0.04;
+    const TIME_SMOOTHING = 0.62;
+
+    function clamp(value, min, max) {
+      return Math.max(min, Math.min(max, value));
+    }
+
+    function pointOnSegment(start, end, t) {
+      return {
+        x: start.x + (end.x - start.x) * t,
+        y: start.y + (end.y - start.y) * t
+      };
+    }
+
+    function stabilizeLookVector(vector) {
+      if (vector.angleDeg === null) {
+        return vector;
+      }
+
+      const absX = Math.abs(vector.x);
+      const absY = Math.abs(vector.y);
+      let x = vector.x;
+      let y = vector.y;
+
+      if (absX > absY * 5) {
+        y = 0;
+      } else if (absY > absX * 5) {
+        x = 0;
+      }
+
+      const length = Math.hypot(x, y);
+      if (length < 0.001) {
+        return { ...vector, x: 0, y: 0, angleDeg: null };
+      }
+
+      return {
+        ...vector,
+        x: x / length,
+        y: y / length,
+        angleDeg: Math.atan2(y, x) * 180 / Math.PI
+      };
+    }
+
+    function closestTrackTime(vector) {
+      if (!config.directionTrack?.length || vector.angleDeg === null) {
+        lockedTrackSegment = null;
+        return {
+          time: defaultPose.sourceTimeSeconds,
+          segment: null
+        };
+      }
+
+      const target = { x: vector.x, y: vector.y };
+      let best = {
+        time: defaultPose.sourceTimeSeconds,
+        cost: Number.POSITIVE_INFINITY,
+        segment: null
+      };
+      let locked = null;
+
+      for (let i = 0; i < config.directionTrack.length - 1; i++) {
+        const start = config.directionTrack[i];
+        const end = config.directionTrack[i + 1];
+        const a = start.direction;
+        const b = end.direction;
+        const ab = { x: b.x - a.x, y: b.y - a.y };
+        const abLenSq = ab.x * ab.x + ab.y * ab.y;
+        const projected = abLenSq < 0.0001
+          ? 0
+          : clamp(((target.x - a.x) * ab.x + (target.y - a.y) * ab.y) / abLenSq, 0, 1);
+        const point = pointOnSegment(a, b, projected);
+        const dx = target.x - point.x;
+        const dy = target.y - point.y;
+        const candidateTime = start.time + (end.time - start.time) * projected;
+        const cost = dx * dx + dy * dy;
+        const candidate = { time: candidateTime, cost, segment: i };
+
+        if (cost < best.cost) {
+          best = candidate;
+        }
+
+        if (i === lockedTrackSegment) {
+          locked = candidate;
+        }
+      }
+
+      if (locked && locked.cost <= best.cost + TRACK_SWITCH_MARGIN) {
+        return locked;
+      }
+
+      lockedTrackSegment = best.segment;
+      return best;
+    }
+
+    function getHeadPoint() {
+      const rect = cat.getBoundingClientRect();
+      return {
+        x: rect.left + rect.width * (config.headCenter.x / config.canvasSize.width),
+        y: rect.top + rect.height * (config.headCenter.y / config.canvasSize.height)
+      };
+    }
+
+    function getTargetVector() {
+      const head = getHeadPoint();
+      const dx = pointer.x - head.x;
+      const dy = head.y - pointer.y;
+      const distance = Math.hypot(dx, dy);
+      const influence = clamp(distance / config.maxInfluenceDistance, 0, 1);
+
+      if (distance < 1) {
+        return { x: 0, y: 0, influence: 0, angleDeg: null };
+      }
+
+      const x = dx / distance;
+      const y = dy / distance;
+      return {
+        x,
+        y,
+        influence,
+        angleDeg: Math.atan2(y, x) * 180 / Math.PI
+      };
+    }
+
+    function nearestPoseForTime(sourceTime) {
+      let best = config.poses[0];
+      let bestDelta = Number.POSITIVE_INFINITY;
+      for (const pose of config.poses) {
+        const delta = Math.abs(pose.sourceTimeSeconds - sourceTime);
+        if (delta < bestDelta) {
+          best = pose;
+          bestDelta = delta;
+        }
+      }
+      return { pose: best, delta: bestDelta };
+    }
+
+    function updatePointerState(now) {
+      const idleMs = now - pointerMotion.lastMoveAt;
+      const decay = idleMs > 40 ? 0.86 : 0.96;
+      pointerMotion.speed *= decay;
+      pointerMotion.previousState = pointerMotion.state;
+      if (pointerMotion.speed > FAST_POINTER_SPEED) {
+        pointerMotion.lastFastAt = now;
+        pointerMotion.state = "hold";
+      } else if (now - pointerMotion.lastFastAt < STABLE_MS) {
+        pointerMotion.state = "hold";
+      } else if (now - pointerMotion.lastFastAt < STABLE_MS * 3) {
+        pointerMotion.state = "catchUp";
+      } else {
+        pointerMotion.state = "follow";
+      }
+
+      if (pointerMotion.state === "hold" && pointerMotion.previousState !== "hold") {
+        frozen = {
+          pose: currentPose ?? defaultPose,
+          x: smooth.x,
+          y: smooth.y,
+          influence: smooth.influence,
+          time: smooth.time,
+          segment: currentTrackSegment
+        };
+      } else if (pointerMotion.state !== "hold" && pointerMotion.previousState === "hold" && frozen) {
+        smooth.x = frozen.x;
+        smooth.y = frozen.y;
+        smooth.influence = frozen.influence;
+        smooth.time = frozen.time;
+        currentPose = frozen.pose;
+        currentTrackSegment = frozen.segment;
+      }
+    }
+
+    function resolveTargetPose(vector) {
+      if (vector.influence < 0.04 || vector.angleDeg === null) {
+        lockedTrackSegment = null;
+        currentTrackSegment = null;
+        return {
+          pose: defaultPose,
+          targetTime: defaultPose.sourceTimeSeconds,
+          targetSegment: null
+        };
+      }
+
+      const target = closestTrackTime(vector);
+      return {
+        pose: nearestPoseForTime(target.time).pose,
+        targetTime: target.time,
+        targetSegment: target.segment
+      };
+    }
+
+    function displayTargetPose(targetTime, targetSegment, now) {
+      const canSwitch = now - lastFrameSwitchAt >= FRAME_HOLD_MS;
+      if (currentTrackSegment === null || currentTrackSegment !== targetSegment) {
+        smooth.time = targetTime;
+        currentTrackSegment = targetSegment;
+      } else {
+        smooth.time += (targetTime - smooth.time) * TIME_SMOOTHING;
+      }
+
+      const targetPose = nearestPoseForTime(smooth.time).pose;
+
+      if (!currentPose || (targetPose.id !== currentPose.id && canSwitch)) {
+        currentPose = targetPose;
+        lastFrameSwitchAt = now;
+      }
+
+      return {
+        active: currentPose,
+        debug: `${currentPose.id.replace("pose_", "#")} smooth ${FRAME_HOLD_MS}ms seg ${currentTrackSegment ?? "-"}`,
+        targetTime
+      };
+    }
+
+    function render() {
+      if (!config) {
+        requestAnimationFrame(render);
+        return;
+      }
+      const now = performance.now();
+      updatePointerState(now);
+
+      const target = getTargetVector();
+      const s = 0.34;
+      if (pointerMotion.state !== "hold") {
+        smooth.x += (target.x - smooth.x) * s;
+        smooth.y += (target.y - smooth.y) * s;
+        smooth.influence += (target.influence - smooth.influence) * s;
+      }
+      const smoothLength = Math.hypot(smooth.x, smooth.y);
+      const vector = {
+        x: smoothLength > 0.001 ? smooth.x / smoothLength : 0,
+        y: smoothLength > 0.001 ? smooth.y / smoothLength : 0,
+        influence: smooth.influence,
+        angleDeg: smoothLength > 0.001 ? Math.atan2(smooth.y, smooth.x) * 180 / Math.PI : null
+      };
+      const stableVector = stabilizeLookVector(vector);
+
+      const heldPose = frozen?.pose ?? currentPose ?? defaultPose;
+      const heldDebug = `${heldPose.id.replace("pose_", "#")} frozen`;
+      const poseState = pointerMotion.state === "hold"
+        ? { active: heldPose, debug: heldDebug, targetTime: frozen?.time ?? smooth.time }
+        : (() => {
+          const resolved = resolveTargetPose(stableVector);
+          return displayTargetPose(resolved.targetTime, resolved.targetSegment, now);
+        })();
+      const { active, debug, targetTime: activeTime } = poseState;
+      for (const [id, img] of images) {
+        const visible = id === active.id;
+        img.style.opacity = visible ? 1 : 0;
+        img.style.display = visible ? "block" : "none";
+      }
+
+      poseName.textContent = `${active.id} @ ${active.sourceTimeSeconds.toFixed(1)}s`;
+      influenceBar.style.width = `${Math.round(vector.influence * 100)}%`;
+      angleText.textContent = `${activeTime.toFixed(2)}s`;
+      weightText.textContent = `${pointerMotion.state} ${Math.round(pointerMotion.speed)}px/s | ${debug}`;
+
+      const tilt = clamp(stableVector.x * stableVector.influence * 2.5, -2.5, 2.5);
+      const lift = clamp(-stableVector.y * stableVector.influence * 5, -5, 5);
+      cat.style.transform = `translateY(${lift}px) rotate(${tilt}deg)`;
+      wand.style.transform = `translate(${pointer.x}px, ${pointer.y}px) translate(-50%, -50%)`;
+
+      requestAnimationFrame(render);
+    }
+
+    async function init() {
+      const response = await fetch("Assets/Cat/cat_pose_config.json", { cache: "no-store" });
+      config = await response.json();
+      cat.style.aspectRatio = `${config.canvasSize.width} / ${config.canvasSize.height}`;
+      defaultPose = config.poses.find((pose) => pose.id === config.defaultPose) ?? config.poses[0];
+      currentPose = defaultPose;
+      smooth.time = defaultPose.sourceTimeSeconds;
+
+      for (const pose of config.poses) {
+        const img = document.createElement("img");
+        img.alt = "";
+        img.src = `Assets/Cat/${pose.file}`;
+        img.dataset.pose = pose.id;
+        img.draggable = false;
+        img.style.opacity = pose.id === defaultPose.id ? 1 : 0;
+        img.style.display = pose.id === defaultPose.id ? "block" : "none";
+        cat.appendChild(img);
+        images.set(pose.id, img);
+      }
+
+      poseName.textContent = `${defaultPose.id} @ ${defaultPose.sourceTimeSeconds.toFixed(1)}s`;
+    }
+
+    window.addEventListener("pointermove", (event) => {
+      const now = performance.now();
+      const dt = Math.max((now - pointerMotion.lastMoveAt) / 1000, 0.008);
+      const dx = event.clientX - pointerMotion.lastX;
+      const dy = event.clientY - pointerMotion.lastY;
+      const instantSpeed = Math.hypot(dx, dy) / dt;
+      pointerMotion.speed += (instantSpeed - pointerMotion.speed) * 0.35;
+      pointerMotion.lastX = event.clientX;
+      pointerMotion.lastY = event.clientY;
+      pointerMotion.lastMoveAt = now;
+      pointer = { x: event.clientX, y: event.clientY };
+    });
+
+    window.catWandSetPointer = (x, y) => {
+      const now = performance.now();
+      const dt = Math.max((now - pointerMotion.lastMoveAt) / 1000, 0.008);
+      const dx = x - pointerMotion.lastX;
+      const dy = y - pointerMotion.lastY;
+      const instantSpeed = Math.hypot(dx, dy) / dt;
+      pointerMotion.speed += (instantSpeed - pointerMotion.speed) * 0.35;
+      pointerMotion.lastX = x;
+      pointerMotion.lastY = y;
+      pointerMotion.lastMoveAt = now;
+      pointer = { x, y };
+    };
+
+    window.catWandDebug = () => ({
+      pose: poseName.textContent,
+      angle: angleText.textContent,
+      influence: influenceBar.style.width,
+      weights: weightText.textContent,
+      frameCount: config?.frameCount,
+      state: pointerMotion.state,
+      pointerSpeed: Math.round(pointerMotion.speed),
+      trackedTime: smooth.time.toFixed(3),
+      lockedTrackSegment,
+      fastPointerSpeed: FAST_POINTER_SPEED,
+      visibleCount: [...document.querySelectorAll(".cat img")]
+        .filter((img) => getComputedStyle(img).display !== "none").length,
+      visibleOpacity: [...document.querySelectorAll(".cat img")]
+        .filter((img) => getComputedStyle(img).display !== "none")
+        .map((img) => img.style.opacity)
+    });
+
+    window.addEventListener("keydown", (event) => {
+      if (event.code !== "Space") return;
+      hudVisible = !hudVisible;
+      document.querySelector(".hud").style.display = hudVisible ? "block" : "none";
+      event.preventDefault();
+    });
+
+    init().catch((error) => {
+      poseName.textContent = "load failed";
+      weightText.textContent = error.message;
+      console.error(error);
+    });
+    requestAnimationFrame(render);
+  </script>
+</body>
+</html>

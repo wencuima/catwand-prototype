@@ -1,0 +1,4503 @@
+{
+  "assetMode": "full-frame",
+  "imageFormat": "webp",
+  "canvasSize": {
+    "width": 834,
+    "height": 1112
+  },
+  "headCenter": {
+    "x": 417.0,
+    "y": 335.0
+  },
+  "defaultPose": "pose_000",
+  "frameCount": 337,
+  "videoDurationSeconds": 14.042,
+  "maxInfluenceDistance": 760,
+  "smoothing": 0.14,
+  "timeSmoothing": 0.11,
+  "transitionDurationMs": 130,
+  "directionTrack": [
+    {
+      "time": 0.0,
+      "direction": {
+        "x": 0.0,
+        "y": 0.0
+      }
+    },
+    {
+      "time": 0.7,
+      "direction": {
+        "x": 0.0,
+        "y": 0.0
+      }
+    },
+    {
+      "time": 2.0,
+      "direction": {
+        "x": -1.0,
+        "y": 0.0
+      }
+    },
+    {
+      "time": 4.0,
+      "direction": {
+        "x": 1.0,
+        "y": 0.0
+      }
+    },
+    {
+      "time": 5.0,
+      "direction": {
+        "x": 0.707,
+        "y": 0.707
+      }
+    },
+    {
+      "time": 6.5,
+      "direction": {
+        "x": 0.0,
+        "y": 0.0
+      }
+    },
+    {
+      "time": 7.5,
+      "direction": {
+        "x": 0.0,
+        "y": -1.0
+      }
+    },
+    {
+      "time": 8.5,
+      "direction": {
+        "x": -0.707,
+        "y": 0.707
+      }
+    },
+    {
+      "time": 9.3,
+      "direction": {
+        "x": 0.0,
+        "y": 1.0
+      }
+    },
+    {
+      "time": 10.5,
+      "direction": {
+        "x": 0.0,
+        "y": 0.0
+      }
+    },
+    {
+      "time": 11.5,
+      "direction": {
+        "x": -0.707,
+        "y": -0.707
+      }
+    },
+    {
+      "time": 12.0,
+      "direction": {
+        "x": 0.0,
+        "y": -1.0
+      }
+    },
+    {
+      "time": 12.6,
+      "direction": {
+        "x": 0.707,
+        "y": -0.707
+      }
+    },
+    {
+      "time": 13.8,
+      "direction": {
+        "x": 0.0,
+        "y": 0.0
+      }
+    }
+  ],
+  "poses": [
+    {
+      "id": "pose_000",
+      "file": "poses/pose_000.webp",
+      "trackIndex": 0,
+      "direction": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "angleDeg": null,
+      "strength": 0.0,
+      "sourceTimeSeconds": 0.0,
+      "isCenter": true
+    },
+    {
+      "id": "pose_001",
+      "file": "poses/pose_001.webp",
+      "trackIndex": 1,
+      "direction": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "angleDeg": null,
+      "strength": 0.0,
+      "sourceTimeSeconds": 0.042,
+      "isCenter": true
+    },
+    {
+      "id": "pose_002",
+      "file": "poses/pose_002.webp",
+      "trackIndex": 2,
+      "direction": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "angleDeg": null,
+      "strength": 0.0,
+      "sourceTimeSeconds": 0.084,
+      "isCenter": true
+    },
+    {
+      "id": "pose_003",
+      "file": "poses/pose_003.webp",
+      "trackIndex": 3,
+      "direction": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "angleDeg": null,
+      "strength": 0.0,
+      "sourceTimeSeconds": 0.125,
+      "isCenter": true
+    },
+    {
+      "id": "pose_004",
+      "file": "poses/pose_004.webp",
+      "trackIndex": 4,
+      "direction": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "angleDeg": null,
+      "strength": 0.0,
+      "sourceTimeSeconds": 0.167,
+      "isCenter": true
+    },
+    {
+      "id": "pose_005",
+      "file": "poses/pose_005.webp",
+      "trackIndex": 5,
+      "direction": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "angleDeg": null,
+      "strength": 0.0,
+      "sourceTimeSeconds": 0.209,
+      "isCenter": true
+    },
+    {
+      "id": "pose_006",
+      "file": "poses/pose_006.webp",
+      "trackIndex": 6,
+      "direction": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "angleDeg": null,
+      "strength": 0.0,
+      "sourceTimeSeconds": 0.251,
+      "isCenter": true
+    },
+    {
+      "id": "pose_007",
+      "file": "poses/pose_007.webp",
+      "trackIndex": 7,
+      "direction": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "angleDeg": null,
+      "strength": 0.0,
+      "sourceTimeSeconds": 0.293,
+      "isCenter": true
+    },
+    {
+      "id": "pose_008",
+      "file": "poses/pose_008.webp",
+      "trackIndex": 8,
+      "direction": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "angleDeg": null,
+      "strength": 0.0,
+      "sourceTimeSeconds": 0.334,
+      "isCenter": true
+    },
+    {
+      "id": "pose_009",
+      "file": "poses/pose_009.webp",
+      "trackIndex": 9,
+      "direction": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "angleDeg": null,
+      "strength": 0.0,
+      "sourceTimeSeconds": 0.376,
+      "isCenter": true
+    },
+    {
+      "id": "pose_010",
+      "file": "poses/pose_010.webp",
+      "trackIndex": 10,
+      "direction": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "angleDeg": null,
+      "strength": 0.0,
+      "sourceTimeSeconds": 0.418,
+      "isCenter": true
+    },
+    {
+      "id": "pose_011",
+      "file": "poses/pose_011.webp",
+      "trackIndex": 11,
+      "direction": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "angleDeg": null,
+      "strength": 0.0,
+      "sourceTimeSeconds": 0.46,
+      "isCenter": true
+    },
+    {
+      "id": "pose_012",
+      "file": "poses/pose_012.webp",
+      "trackIndex": 12,
+      "direction": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "angleDeg": null,
+      "strength": 0.0,
+      "sourceTimeSeconds": 0.501,
+      "isCenter": true
+    },
+    {
+      "id": "pose_013",
+      "file": "poses/pose_013.webp",
+      "trackIndex": 13,
+      "direction": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "angleDeg": null,
+      "strength": 0.0,
+      "sourceTimeSeconds": 0.543,
+      "isCenter": true
+    },
+    {
+      "id": "pose_014",
+      "file": "poses/pose_014.webp",
+      "trackIndex": 14,
+      "direction": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "angleDeg": null,
+      "strength": 0.0,
+      "sourceTimeSeconds": 0.585,
+      "isCenter": true
+    },
+    {
+      "id": "pose_015",
+      "file": "poses/pose_015.webp",
+      "trackIndex": 15,
+      "direction": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "angleDeg": null,
+      "strength": 0.0,
+      "sourceTimeSeconds": 0.627,
+      "isCenter": true
+    },
+    {
+      "id": "pose_016",
+      "file": "poses/pose_016.webp",
+      "trackIndex": 16,
+      "direction": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "angleDeg": null,
+      "strength": 0.0,
+      "sourceTimeSeconds": 0.669,
+      "isCenter": true
+    },
+    {
+      "id": "pose_017",
+      "file": "poses/pose_017.webp",
+      "trackIndex": 17,
+      "direction": {
+        "x": -1.0,
+        "y": 0.0
+      },
+      "angleDeg": 180.0,
+      "strength": 0.008,
+      "sourceTimeSeconds": 0.71,
+      "isCenter": true
+    },
+    {
+      "id": "pose_018",
+      "file": "poses/pose_018.webp",
+      "trackIndex": 18,
+      "direction": {
+        "x": -1.0,
+        "y": 0.0
+      },
+      "angleDeg": 180.0,
+      "strength": 0.0402,
+      "sourceTimeSeconds": 0.752,
+      "isCenter": true
+    },
+    {
+      "id": "pose_019",
+      "file": "poses/pose_019.webp",
+      "trackIndex": 19,
+      "direction": {
+        "x": -1.0,
+        "y": 0.0
+      },
+      "angleDeg": 180.0,
+      "strength": 0.0723,
+      "sourceTimeSeconds": 0.794,
+      "isCenter": true
+    },
+    {
+      "id": "pose_020",
+      "file": "poses/pose_020.webp",
+      "trackIndex": 20,
+      "direction": {
+        "x": -1.0,
+        "y": 0.0
+      },
+      "angleDeg": 180.0,
+      "strength": 0.1045,
+      "sourceTimeSeconds": 0.836,
+      "isCenter": true
+    },
+    {
+      "id": "pose_021",
+      "file": "poses/pose_021.webp",
+      "trackIndex": 21,
+      "direction": {
+        "x": -1.0,
+        "y": 0.0
+      },
+      "angleDeg": 180.0,
+      "strength": 0.1366,
+      "sourceTimeSeconds": 0.878,
+      "isCenter": true
+    },
+    {
+      "id": "pose_022",
+      "file": "poses/pose_022.webp",
+      "trackIndex": 22,
+      "direction": {
+        "x": -1.0,
+        "y": 0.0
+      },
+      "angleDeg": 180.0,
+      "strength": 0.1688,
+      "sourceTimeSeconds": 0.919,
+      "isCenter": true
+    },
+    {
+      "id": "pose_023",
+      "file": "poses/pose_023.webp",
+      "trackIndex": 23,
+      "direction": {
+        "x": -1.0,
+        "y": 0.0
+      },
+      "angleDeg": 180.0,
+      "strength": 0.2009,
+      "sourceTimeSeconds": 0.961,
+      "isCenter": false
+    },
+    {
+      "id": "pose_024",
+      "file": "poses/pose_024.webp",
+      "trackIndex": 24,
+      "direction": {
+        "x": -1.0,
+        "y": 0.0
+      },
+      "angleDeg": 180.0,
+      "strength": 0.2331,
+      "sourceTimeSeconds": 1.003,
+      "isCenter": false
+    },
+    {
+      "id": "pose_025",
+      "file": "poses/pose_025.webp",
+      "trackIndex": 25,
+      "direction": {
+        "x": -1.0,
+        "y": 0.0
+      },
+      "angleDeg": 180.0,
+      "strength": 0.2652,
+      "sourceTimeSeconds": 1.045,
+      "isCenter": false
+    },
+    {
+      "id": "pose_026",
+      "file": "poses/pose_026.webp",
+      "trackIndex": 26,
+      "direction": {
+        "x": -1.0,
+        "y": 0.0
+      },
+      "angleDeg": 180.0,
+      "strength": 0.2974,
+      "sourceTimeSeconds": 1.087,
+      "isCenter": false
+    },
+    {
+      "id": "pose_027",
+      "file": "poses/pose_027.webp",
+      "trackIndex": 27,
+      "direction": {
+        "x": -1.0,
+        "y": 0.0
+      },
+      "angleDeg": 180.0,
+      "strength": 0.3295,
+      "sourceTimeSeconds": 1.128,
+      "isCenter": false
+    },
+    {
+      "id": "pose_028",
+      "file": "poses/pose_028.webp",
+      "trackIndex": 28,
+      "direction": {
+        "x": -1.0,
+        "y": 0.0
+      },
+      "angleDeg": 180.0,
+      "strength": 0.3616,
+      "sourceTimeSeconds": 1.17,
+      "isCenter": false
+    },
+    {
+      "id": "pose_029",
+      "file": "poses/pose_029.webp",
+      "trackIndex": 29,
+      "direction": {
+        "x": -1.0,
+        "y": 0.0
+      },
+      "angleDeg": 180.0,
+      "strength": 0.3938,
+      "sourceTimeSeconds": 1.212,
+      "isCenter": false
+    },
+    {
+      "id": "pose_030",
+      "file": "poses/pose_030.webp",
+      "trackIndex": 30,
+      "direction": {
+        "x": -1.0,
+        "y": 0.0
+      },
+      "angleDeg": 180.0,
+      "strength": 0.4259,
+      "sourceTimeSeconds": 1.254,
+      "isCenter": false
+    },
+    {
+      "id": "pose_031",
+      "file": "poses/pose_031.webp",
+      "trackIndex": 31,
+      "direction": {
+        "x": -1.0,
+        "y": 0.0
+      },
+      "angleDeg": 180.0,
+      "strength": 0.4581,
+      "sourceTimeSeconds": 1.296,
+      "isCenter": false
+    },
+    {
+      "id": "pose_032",
+      "file": "poses/pose_032.webp",
+      "trackIndex": 32,
+      "direction": {
+        "x": -1.0,
+        "y": 0.0
+      },
+      "angleDeg": 180.0,
+      "strength": 0.4902,
+      "sourceTimeSeconds": 1.337,
+      "isCenter": false
+    },
+    {
+      "id": "pose_033",
+      "file": "poses/pose_033.webp",
+      "trackIndex": 33,
+      "direction": {
+        "x": -1.0,
+        "y": 0.0
+      },
+      "angleDeg": 180.0,
+      "strength": 0.5224,
+      "sourceTimeSeconds": 1.379,
+      "isCenter": false
+    },
+    {
+      "id": "pose_034",
+      "file": "poses/pose_034.webp",
+      "trackIndex": 34,
+      "direction": {
+        "x": -1.0,
+        "y": 0.0
+      },
+      "angleDeg": 180.0,
+      "strength": 0.5545,
+      "sourceTimeSeconds": 1.421,
+      "isCenter": false
+    },
+    {
+      "id": "pose_035",
+      "file": "poses/pose_035.webp",
+      "trackIndex": 35,
+      "direction": {
+        "x": -1.0,
+        "y": 0.0
+      },
+      "angleDeg": 180.0,
+      "strength": 0.5867,
+      "sourceTimeSeconds": 1.463,
+      "isCenter": false
+    },
+    {
+      "id": "pose_036",
+      "file": "poses/pose_036.webp",
+      "trackIndex": 36,
+      "direction": {
+        "x": -1.0,
+        "y": 0.0
+      },
+      "angleDeg": 180.0,
+      "strength": 0.6188,
+      "sourceTimeSeconds": 1.504,
+      "isCenter": false
+    },
+    {
+      "id": "pose_037",
+      "file": "poses/pose_037.webp",
+      "trackIndex": 37,
+      "direction": {
+        "x": -1.0,
+        "y": 0.0
+      },
+      "angleDeg": 180.0,
+      "strength": 0.651,
+      "sourceTimeSeconds": 1.546,
+      "isCenter": false
+    },
+    {
+      "id": "pose_038",
+      "file": "poses/pose_038.webp",
+      "trackIndex": 38,
+      "direction": {
+        "x": -1.0,
+        "y": 0.0
+      },
+      "angleDeg": 180.0,
+      "strength": 0.6831,
+      "sourceTimeSeconds": 1.588,
+      "isCenter": false
+    },
+    {
+      "id": "pose_039",
+      "file": "poses/pose_039.webp",
+      "trackIndex": 39,
+      "direction": {
+        "x": -1.0,
+        "y": 0.0
+      },
+      "angleDeg": 180.0,
+      "strength": 0.7153,
+      "sourceTimeSeconds": 1.63,
+      "isCenter": false
+    },
+    {
+      "id": "pose_040",
+      "file": "poses/pose_040.webp",
+      "trackIndex": 40,
+      "direction": {
+        "x": -1.0,
+        "y": 0.0
+      },
+      "angleDeg": 180.0,
+      "strength": 0.7474,
+      "sourceTimeSeconds": 1.672,
+      "isCenter": false
+    },
+    {
+      "id": "pose_041",
+      "file": "poses/pose_041.webp",
+      "trackIndex": 41,
+      "direction": {
+        "x": -1.0,
+        "y": 0.0
+      },
+      "angleDeg": 180.0,
+      "strength": 0.7796,
+      "sourceTimeSeconds": 1.713,
+      "isCenter": false
+    },
+    {
+      "id": "pose_042",
+      "file": "poses/pose_042.webp",
+      "trackIndex": 42,
+      "direction": {
+        "x": -1.0,
+        "y": 0.0
+      },
+      "angleDeg": 180.0,
+      "strength": 0.8117,
+      "sourceTimeSeconds": 1.755,
+      "isCenter": false
+    },
+    {
+      "id": "pose_043",
+      "file": "poses/pose_043.webp",
+      "trackIndex": 43,
+      "direction": {
+        "x": -1.0,
+        "y": 0.0
+      },
+      "angleDeg": 180.0,
+      "strength": 0.8438,
+      "sourceTimeSeconds": 1.797,
+      "isCenter": false
+    },
+    {
+      "id": "pose_044",
+      "file": "poses/pose_044.webp",
+      "trackIndex": 44,
+      "direction": {
+        "x": -1.0,
+        "y": 0.0
+      },
+      "angleDeg": 180.0,
+      "strength": 0.876,
+      "sourceTimeSeconds": 1.839,
+      "isCenter": false
+    },
+    {
+      "id": "pose_045",
+      "file": "poses/pose_045.webp",
+      "trackIndex": 45,
+      "direction": {
+        "x": -1.0,
+        "y": 0.0
+      },
+      "angleDeg": 180.0,
+      "strength": 0.9081,
+      "sourceTimeSeconds": 1.881,
+      "isCenter": false
+    },
+    {
+      "id": "pose_046",
+      "file": "poses/pose_046.webp",
+      "trackIndex": 46,
+      "direction": {
+        "x": -1.0,
+        "y": 0.0
+      },
+      "angleDeg": 180.0,
+      "strength": 0.9403,
+      "sourceTimeSeconds": 1.922,
+      "isCenter": false
+    },
+    {
+      "id": "pose_047",
+      "file": "poses/pose_047.webp",
+      "trackIndex": 47,
+      "direction": {
+        "x": -1.0,
+        "y": 0.0
+      },
+      "angleDeg": 180.0,
+      "strength": 0.9724,
+      "sourceTimeSeconds": 1.964,
+      "isCenter": false
+    },
+    {
+      "id": "pose_048",
+      "file": "poses/pose_048.webp",
+      "trackIndex": 48,
+      "direction": {
+        "x": -1.0,
+        "y": 0.0
+      },
+      "angleDeg": 180.0,
+      "strength": 0.994,
+      "sourceTimeSeconds": 2.006,
+      "isCenter": false
+    },
+    {
+      "id": "pose_049",
+      "file": "poses/pose_049.webp",
+      "trackIndex": 49,
+      "direction": {
+        "x": -1.0,
+        "y": 0.0
+      },
+      "angleDeg": 180.0,
+      "strength": 0.9523,
+      "sourceTimeSeconds": 2.048,
+      "isCenter": false
+    },
+    {
+      "id": "pose_050",
+      "file": "poses/pose_050.webp",
+      "trackIndex": 50,
+      "direction": {
+        "x": -1.0,
+        "y": 0.0
+      },
+      "angleDeg": 180.0,
+      "strength": 0.9105,
+      "sourceTimeSeconds": 2.09,
+      "isCenter": false
+    },
+    {
+      "id": "pose_051",
+      "file": "poses/pose_051.webp",
+      "trackIndex": 51,
+      "direction": {
+        "x": -1.0,
+        "y": 0.0
+      },
+      "angleDeg": 180.0,
+      "strength": 0.8687,
+      "sourceTimeSeconds": 2.131,
+      "isCenter": false
+    },
+    {
+      "id": "pose_052",
+      "file": "poses/pose_052.webp",
+      "trackIndex": 52,
+      "direction": {
+        "x": -1.0,
+        "y": 0.0
+      },
+      "angleDeg": 180.0,
+      "strength": 0.8269,
+      "sourceTimeSeconds": 2.173,
+      "isCenter": false
+    },
+    {
+      "id": "pose_053",
+      "file": "poses/pose_053.webp",
+      "trackIndex": 53,
+      "direction": {
+        "x": -1.0,
+        "y": 0.0
+      },
+      "angleDeg": 180.0,
+      "strength": 0.7851,
+      "sourceTimeSeconds": 2.215,
+      "isCenter": false
+    },
+    {
+      "id": "pose_054",
+      "file": "poses/pose_054.webp",
+      "trackIndex": 54,
+      "direction": {
+        "x": -1.0,
+        "y": 0.0
+      },
+      "angleDeg": 180.0,
+      "strength": 0.7433,
+      "sourceTimeSeconds": 2.257,
+      "isCenter": false
+    },
+    {
+      "id": "pose_055",
+      "file": "poses/pose_055.webp",
+      "trackIndex": 55,
+      "direction": {
+        "x": -1.0,
+        "y": 0.0
+      },
+      "angleDeg": 180.0,
+      "strength": 0.7015,
+      "sourceTimeSeconds": 2.298,
+      "isCenter": false
+    },
+    {
+      "id": "pose_056",
+      "file": "poses/pose_056.webp",
+      "trackIndex": 56,
+      "direction": {
+        "x": -1.0,
+        "y": 0.0
+      },
+      "angleDeg": 180.0,
+      "strength": 0.6597,
+      "sourceTimeSeconds": 2.34,
+      "isCenter": false
+    },
+    {
+      "id": "pose_057",
+      "file": "poses/pose_057.webp",
+      "trackIndex": 57,
+      "direction": {
+        "x": -1.0,
+        "y": 0.0
+      },
+      "angleDeg": 180.0,
+      "strength": 0.6179,
+      "sourceTimeSeconds": 2.382,
+      "isCenter": false
+    },
+    {
+      "id": "pose_058",
+      "file": "poses/pose_058.webp",
+      "trackIndex": 58,
+      "direction": {
+        "x": -1.0,
+        "y": 0.0
+      },
+      "angleDeg": 180.0,
+      "strength": 0.5761,
+      "sourceTimeSeconds": 2.424,
+      "isCenter": false
+    },
+    {
+      "id": "pose_059",
+      "file": "poses/pose_059.webp",
+      "trackIndex": 59,
+      "direction": {
+        "x": -1.0,
+        "y": 0.0
+      },
+      "angleDeg": 180.0,
+      "strength": 0.5344,
+      "sourceTimeSeconds": 2.466,
+      "isCenter": false
+    },
+    {
+      "id": "pose_060",
+      "file": "poses/pose_060.webp",
+      "trackIndex": 60,
+      "direction": {
+        "x": -1.0,
+        "y": 0.0
+      },
+      "angleDeg": 180.0,
+      "strength": 0.4926,
+      "sourceTimeSeconds": 2.507,
+      "isCenter": false
+    },
+    {
+      "id": "pose_061",
+      "file": "poses/pose_061.webp",
+      "trackIndex": 61,
+      "direction": {
+        "x": -1.0,
+        "y": 0.0
+      },
+      "angleDeg": 180.0,
+      "strength": 0.4508,
+      "sourceTimeSeconds": 2.549,
+      "isCenter": false
+    },
+    {
+      "id": "pose_062",
+      "file": "poses/pose_062.webp",
+      "trackIndex": 62,
+      "direction": {
+        "x": -1.0,
+        "y": 0.0
+      },
+      "angleDeg": 180.0,
+      "strength": 0.409,
+      "sourceTimeSeconds": 2.591,
+      "isCenter": false
+    },
+    {
+      "id": "pose_063",
+      "file": "poses/pose_063.webp",
+      "trackIndex": 63,
+      "direction": {
+        "x": -1.0,
+        "y": 0.0
+      },
+      "angleDeg": 180.0,
+      "strength": 0.3672,
+      "sourceTimeSeconds": 2.633,
+      "isCenter": false
+    },
+    {
+      "id": "pose_064",
+      "file": "poses/pose_064.webp",
+      "trackIndex": 64,
+      "direction": {
+        "x": -1.0,
+        "y": 0.0
+      },
+      "angleDeg": 180.0,
+      "strength": 0.3254,
+      "sourceTimeSeconds": 2.675,
+      "isCenter": false
+    },
+    {
+      "id": "pose_065",
+      "file": "poses/pose_065.webp",
+      "trackIndex": 65,
+      "direction": {
+        "x": -1.0,
+        "y": 0.0
+      },
+      "angleDeg": 180.0,
+      "strength": 0.2836,
+      "sourceTimeSeconds": 2.716,
+      "isCenter": false
+    },
+    {
+      "id": "pose_066",
+      "file": "poses/pose_066.webp",
+      "trackIndex": 66,
+      "direction": {
+        "x": -1.0,
+        "y": 0.0
+      },
+      "angleDeg": 180.0,
+      "strength": 0.2418,
+      "sourceTimeSeconds": 2.758,
+      "isCenter": false
+    },
+    {
+      "id": "pose_067",
+      "file": "poses/pose_067.webp",
+      "trackIndex": 67,
+      "direction": {
+        "x": -1.0,
+        "y": 0.0
+      },
+      "angleDeg": 180.0,
+      "strength": 0.2,
+      "sourceTimeSeconds": 2.8,
+      "isCenter": false
+    },
+    {
+      "id": "pose_068",
+      "file": "poses/pose_068.webp",
+      "trackIndex": 68,
+      "direction": {
+        "x": -1.0,
+        "y": 0.0
+      },
+      "angleDeg": 180.0,
+      "strength": 0.1582,
+      "sourceTimeSeconds": 2.842,
+      "isCenter": true
+    },
+    {
+      "id": "pose_069",
+      "file": "poses/pose_069.webp",
+      "trackIndex": 69,
+      "direction": {
+        "x": -1.0,
+        "y": 0.0
+      },
+      "angleDeg": 180.0,
+      "strength": 0.1164,
+      "sourceTimeSeconds": 2.884,
+      "isCenter": true
+    },
+    {
+      "id": "pose_070",
+      "file": "poses/pose_070.webp",
+      "trackIndex": 70,
+      "direction": {
+        "x": -1.0,
+        "y": 0.0
+      },
+      "angleDeg": 180.0,
+      "strength": 0.0747,
+      "sourceTimeSeconds": 2.925,
+      "isCenter": true
+    },
+    {
+      "id": "pose_071",
+      "file": "poses/pose_071.webp",
+      "trackIndex": 71,
+      "direction": {
+        "x": -1.0,
+        "y": 0.0
+      },
+      "angleDeg": 180.0,
+      "strength": 0.0329,
+      "sourceTimeSeconds": 2.967,
+      "isCenter": true
+    },
+    {
+      "id": "pose_072",
+      "file": "poses/pose_072.webp",
+      "trackIndex": 72,
+      "direction": {
+        "x": 1.0,
+        "y": 0.0
+      },
+      "angleDeg": 0.0,
+      "strength": 0.0089,
+      "sourceTimeSeconds": 3.009,
+      "isCenter": true
+    },
+    {
+      "id": "pose_073",
+      "file": "poses/pose_073.webp",
+      "trackIndex": 73,
+      "direction": {
+        "x": 1.0,
+        "y": 0.0
+      },
+      "angleDeg": 0.0,
+      "strength": 0.0507,
+      "sourceTimeSeconds": 3.051,
+      "isCenter": true
+    },
+    {
+      "id": "pose_074",
+      "file": "poses/pose_074.webp",
+      "trackIndex": 74,
+      "direction": {
+        "x": 1.0,
+        "y": 0.0
+      },
+      "angleDeg": 0.0,
+      "strength": 0.0925,
+      "sourceTimeSeconds": 3.093,
+      "isCenter": true
+    },
+    {
+      "id": "pose_075",
+      "file": "poses/pose_075.webp",
+      "trackIndex": 75,
+      "direction": {
+        "x": 1.0,
+        "y": 0.0
+      },
+      "angleDeg": 0.0,
+      "strength": 0.1343,
+      "sourceTimeSeconds": 3.134,
+      "isCenter": true
+    },
+    {
+      "id": "pose_076",
+      "file": "poses/pose_076.webp",
+      "trackIndex": 76,
+      "direction": {
+        "x": 1.0,
+        "y": 0.0
+      },
+      "angleDeg": 0.0,
+      "strength": 0.1761,
+      "sourceTimeSeconds": 3.176,
+      "isCenter": true
+    },
+    {
+      "id": "pose_077",
+      "file": "poses/pose_077.webp",
+      "trackIndex": 77,
+      "direction": {
+        "x": 1.0,
+        "y": 0.0
+      },
+      "angleDeg": 0.0,
+      "strength": 0.2179,
+      "sourceTimeSeconds": 3.218,
+      "isCenter": false
+    },
+    {
+      "id": "pose_078",
+      "file": "poses/pose_078.webp",
+      "trackIndex": 78,
+      "direction": {
+        "x": 1.0,
+        "y": 0.0
+      },
+      "angleDeg": 0.0,
+      "strength": 0.2597,
+      "sourceTimeSeconds": 3.26,
+      "isCenter": false
+    },
+    {
+      "id": "pose_079",
+      "file": "poses/pose_079.webp",
+      "trackIndex": 79,
+      "direction": {
+        "x": 1.0,
+        "y": 0.0
+      },
+      "angleDeg": 0.0,
+      "strength": 0.3015,
+      "sourceTimeSeconds": 3.301,
+      "isCenter": false
+    },
+    {
+      "id": "pose_080",
+      "file": "poses/pose_080.webp",
+      "trackIndex": 80,
+      "direction": {
+        "x": 1.0,
+        "y": 0.0
+      },
+      "angleDeg": 0.0,
+      "strength": 0.3433,
+      "sourceTimeSeconds": 3.343,
+      "isCenter": false
+    },
+    {
+      "id": "pose_081",
+      "file": "poses/pose_081.webp",
+      "trackIndex": 81,
+      "direction": {
+        "x": 1.0,
+        "y": 0.0
+      },
+      "angleDeg": 0.0,
+      "strength": 0.385,
+      "sourceTimeSeconds": 3.385,
+      "isCenter": false
+    },
+    {
+      "id": "pose_082",
+      "file": "poses/pose_082.webp",
+      "trackIndex": 82,
+      "direction": {
+        "x": 1.0,
+        "y": 0.0
+      },
+      "angleDeg": 0.0,
+      "strength": 0.4268,
+      "sourceTimeSeconds": 3.427,
+      "isCenter": false
+    },
+    {
+      "id": "pose_083",
+      "file": "poses/pose_083.webp",
+      "trackIndex": 83,
+      "direction": {
+        "x": 1.0,
+        "y": 0.0
+      },
+      "angleDeg": 0.0,
+      "strength": 0.4686,
+      "sourceTimeSeconds": 3.469,
+      "isCenter": false
+    },
+    {
+      "id": "pose_084",
+      "file": "poses/pose_084.webp",
+      "trackIndex": 84,
+      "direction": {
+        "x": 1.0,
+        "y": 0.0
+      },
+      "angleDeg": 0.0,
+      "strength": 0.5104,
+      "sourceTimeSeconds": 3.51,
+      "isCenter": false
+    },
+    {
+      "id": "pose_085",
+      "file": "poses/pose_085.webp",
+      "trackIndex": 85,
+      "direction": {
+        "x": 1.0,
+        "y": 0.0
+      },
+      "angleDeg": 0.0,
+      "strength": 0.5522,
+      "sourceTimeSeconds": 3.552,
+      "isCenter": false
+    },
+    {
+      "id": "pose_086",
+      "file": "poses/pose_086.webp",
+      "trackIndex": 86,
+      "direction": {
+        "x": 1.0,
+        "y": 0.0
+      },
+      "angleDeg": 0.0,
+      "strength": 0.594,
+      "sourceTimeSeconds": 3.594,
+      "isCenter": false
+    },
+    {
+      "id": "pose_087",
+      "file": "poses/pose_087.webp",
+      "trackIndex": 87,
+      "direction": {
+        "x": 1.0,
+        "y": 0.0
+      },
+      "angleDeg": 0.0,
+      "strength": 0.6358,
+      "sourceTimeSeconds": 3.636,
+      "isCenter": false
+    },
+    {
+      "id": "pose_088",
+      "file": "poses/pose_088.webp",
+      "trackIndex": 88,
+      "direction": {
+        "x": 1.0,
+        "y": 0.0
+      },
+      "angleDeg": 0.0,
+      "strength": 0.6776,
+      "sourceTimeSeconds": 3.678,
+      "isCenter": false
+    },
+    {
+      "id": "pose_089",
+      "file": "poses/pose_089.webp",
+      "trackIndex": 89,
+      "direction": {
+        "x": 1.0,
+        "y": 0.0
+      },
+      "angleDeg": 0.0,
+      "strength": 0.7194,
+      "sourceTimeSeconds": 3.719,
+      "isCenter": false
+    },
+    {
+      "id": "pose_090",
+      "file": "poses/pose_090.webp",
+      "trackIndex": 90,
+      "direction": {
+        "x": 1.0,
+        "y": 0.0
+      },
+      "angleDeg": 0.0,
+      "strength": 0.7612,
+      "sourceTimeSeconds": 3.761,
+      "isCenter": false
+    },
+    {
+      "id": "pose_091",
+      "file": "poses/pose_091.webp",
+      "trackIndex": 91,
+      "direction": {
+        "x": 1.0,
+        "y": 0.0
+      },
+      "angleDeg": 0.0,
+      "strength": 0.803,
+      "sourceTimeSeconds": 3.803,
+      "isCenter": false
+    },
+    {
+      "id": "pose_092",
+      "file": "poses/pose_092.webp",
+      "trackIndex": 92,
+      "direction": {
+        "x": 1.0,
+        "y": 0.0
+      },
+      "angleDeg": 0.0,
+      "strength": 0.8447,
+      "sourceTimeSeconds": 3.845,
+      "isCenter": false
+    },
+    {
+      "id": "pose_093",
+      "file": "poses/pose_093.webp",
+      "trackIndex": 93,
+      "direction": {
+        "x": 1.0,
+        "y": 0.0
+      },
+      "angleDeg": 0.0,
+      "strength": 0.8865,
+      "sourceTimeSeconds": 3.887,
+      "isCenter": false
+    },
+    {
+      "id": "pose_094",
+      "file": "poses/pose_094.webp",
+      "trackIndex": 94,
+      "direction": {
+        "x": 1.0,
+        "y": 0.0
+      },
+      "angleDeg": 0.0,
+      "strength": 0.9283,
+      "sourceTimeSeconds": 3.928,
+      "isCenter": false
+    },
+    {
+      "id": "pose_095",
+      "file": "poses/pose_095.webp",
+      "trackIndex": 95,
+      "direction": {
+        "x": 1.0,
+        "y": 0.0
+      },
+      "angleDeg": 0.0,
+      "strength": 0.9701,
+      "sourceTimeSeconds": 3.97,
+      "isCenter": false
+    },
+    {
+      "id": "pose_096",
+      "file": "poses/pose_096.webp",
+      "trackIndex": 96,
+      "direction": {
+        "x": 1.0,
+        "y": 0.0084
+      },
+      "angleDeg": 0.48,
+      "strength": 0.9965,
+      "sourceTimeSeconds": 4.012,
+      "isCenter": false
+    },
+    {
+      "id": "pose_097",
+      "file": "poses/pose_097.webp",
+      "trackIndex": 97,
+      "direction": {
+        "x": 0.9993,
+        "y": 0.0385
+      },
+      "angleDeg": 2.21,
+      "strength": 0.985,
+      "sourceTimeSeconds": 4.054,
+      "isCenter": false
+    },
+    {
+      "id": "pose_098",
+      "file": "poses/pose_098.webp",
+      "trackIndex": 98,
+      "direction": {
+        "x": 0.9976,
+        "y": 0.0693
+      },
+      "angleDeg": 3.97,
+      "strength": 0.9744,
+      "sourceTimeSeconds": 4.095,
+      "isCenter": false
+    },
+    {
+      "id": "pose_099",
+      "file": "poses/pose_099.webp",
+      "trackIndex": 99,
+      "direction": {
+        "x": 0.9949,
+        "y": 0.1006
+      },
+      "angleDeg": 5.77,
+      "strength": 0.9647,
+      "sourceTimeSeconds": 4.137,
+      "isCenter": false
+    },
+    {
+      "id": "pose_100",
+      "file": "poses/pose_100.webp",
+      "trackIndex": 100,
+      "direction": {
+        "x": 0.9912,
+        "y": 0.1324
+      },
+      "angleDeg": 7.61,
+      "strength": 0.956,
+      "sourceTimeSeconds": 4.179,
+      "isCenter": false
+    },
+    {
+      "id": "pose_101",
+      "file": "poses/pose_101.webp",
+      "trackIndex": 101,
+      "direction": {
+        "x": 0.9863,
+        "y": 0.1647
+      },
+      "angleDeg": 9.48,
+      "strength": 0.9482,
+      "sourceTimeSeconds": 4.221,
+      "isCenter": false
+    },
+    {
+      "id": "pose_102",
+      "file": "poses/pose_102.webp",
+      "trackIndex": 102,
+      "direction": {
+        "x": 0.9804,
+        "y": 0.1972
+      },
+      "angleDeg": 11.37,
+      "strength": 0.9415,
+      "sourceTimeSeconds": 4.263,
+      "isCenter": false
+    },
+    {
+      "id": "pose_103",
+      "file": "poses/pose_103.webp",
+      "trackIndex": 103,
+      "direction": {
+        "x": 0.9732,
+        "y": 0.23
+      },
+      "angleDeg": 13.3,
+      "strength": 0.9359,
+      "sourceTimeSeconds": 4.304,
+      "isCenter": false
+    },
+    {
+      "id": "pose_104",
+      "file": "poses/pose_104.webp",
+      "trackIndex": 104,
+      "direction": {
+        "x": 0.9648,
+        "y": 0.2628
+      },
+      "angleDeg": 15.24,
+      "strength": 0.9313,
+      "sourceTimeSeconds": 4.346,
+      "isCenter": false
+    },
+    {
+      "id": "pose_105",
+      "file": "poses/pose_105.webp",
+      "trackIndex": 105,
+      "direction": {
+        "x": 0.9553,
+        "y": 0.2957
+      },
+      "angleDeg": 17.2,
+      "strength": 0.9278,
+      "sourceTimeSeconds": 4.388,
+      "isCenter": false
+    },
+    {
+      "id": "pose_106",
+      "file": "poses/pose_106.webp",
+      "trackIndex": 106,
+      "direction": {
+        "x": 0.9445,
+        "y": 0.3284
+      },
+      "angleDeg": 19.17,
+      "strength": 0.9254,
+      "sourceTimeSeconds": 4.43,
+      "isCenter": false
+    },
+    {
+      "id": "pose_107",
+      "file": "poses/pose_107.webp",
+      "trackIndex": 107,
+      "direction": {
+        "x": 0.9326,
+        "y": 0.3608
+      },
+      "angleDeg": 21.15,
+      "strength": 0.9241,
+      "sourceTimeSeconds": 4.472,
+      "isCenter": false
+    },
+    {
+      "id": "pose_108",
+      "file": "poses/pose_108.webp",
+      "trackIndex": 108,
+      "direction": {
+        "x": 0.9196,
+        "y": 0.3929
+      },
+      "angleDeg": 23.13,
+      "strength": 0.9239,
+      "sourceTimeSeconds": 4.513,
+      "isCenter": false
+    },
+    {
+      "id": "pose_109",
+      "file": "poses/pose_109.webp",
+      "trackIndex": 109,
+      "direction": {
+        "x": 0.9055,
+        "y": 0.4244
+      },
+      "angleDeg": 25.12,
+      "strength": 0.9248,
+      "sourceTimeSeconds": 4.555,
+      "isCenter": false
+    },
+    {
+      "id": "pose_110",
+      "file": "poses/pose_110.webp",
+      "trackIndex": 110,
+      "direction": {
+        "x": 0.8903,
+        "y": 0.4554
+      },
+      "angleDeg": 27.09,
+      "strength": 0.9268,
+      "sourceTimeSeconds": 4.597,
+      "isCenter": false
+    },
+    {
+      "id": "pose_111",
+      "file": "poses/pose_111.webp",
+      "trackIndex": 111,
+      "direction": {
+        "x": 0.8741,
+        "y": 0.4857
+      },
+      "angleDeg": 29.06,
+      "strength": 0.9299,
+      "sourceTimeSeconds": 4.639,
+      "isCenter": false
+    },
+    {
+      "id": "pose_112",
+      "file": "poses/pose_112.webp",
+      "trackIndex": 112,
+      "direction": {
+        "x": 0.8571,
+        "y": 0.5151
+      },
+      "angleDeg": 31.01,
+      "strength": 0.9341,
+      "sourceTimeSeconds": 4.681,
+      "isCenter": false
+    },
+    {
+      "id": "pose_113",
+      "file": "poses/pose_113.webp",
+      "trackIndex": 113,
+      "direction": {
+        "x": 0.8393,
+        "y": 0.5437
+      },
+      "angleDeg": 32.94,
+      "strength": 0.9393,
+      "sourceTimeSeconds": 4.722,
+      "isCenter": false
+    },
+    {
+      "id": "pose_114",
+      "file": "poses/pose_114.webp",
+      "trackIndex": 114,
+      "direction": {
+        "x": 0.8207,
+        "y": 0.5713
+      },
+      "angleDeg": 34.84,
+      "strength": 0.9456,
+      "sourceTimeSeconds": 4.764,
+      "isCenter": false
+    },
+    {
+      "id": "pose_115",
+      "file": "poses/pose_115.webp",
+      "trackIndex": 115,
+      "direction": {
+        "x": 0.8016,
+        "y": 0.5979
+      },
+      "angleDeg": 36.72,
+      "strength": 0.953,
+      "sourceTimeSeconds": 4.806,
+      "isCenter": false
+    },
+    {
+      "id": "pose_116",
+      "file": "poses/pose_116.webp",
+      "trackIndex": 116,
+      "direction": {
+        "x": 0.7819,
+        "y": 0.6235
+      },
+      "angleDeg": 38.57,
+      "strength": 0.9613,
+      "sourceTimeSeconds": 4.848,
+      "isCenter": false
+    },
+    {
+      "id": "pose_117",
+      "file": "poses/pose_117.webp",
+      "trackIndex": 117,
+      "direction": {
+        "x": 0.7617,
+        "y": 0.6479
+      },
+      "angleDeg": 40.38,
+      "strength": 0.9707,
+      "sourceTimeSeconds": 4.89,
+      "isCenter": false
+    },
+    {
+      "id": "pose_118",
+      "file": "poses/pose_118.webp",
+      "trackIndex": 118,
+      "direction": {
+        "x": 0.7413,
+        "y": 0.6712
+      },
+      "angleDeg": 42.16,
+      "strength": 0.9809,
+      "sourceTimeSeconds": 4.931,
+      "isCenter": false
+    },
+    {
+      "id": "pose_119",
+      "file": "poses/pose_119.webp",
+      "trackIndex": 119,
+      "direction": {
+        "x": 0.7205,
+        "y": 0.6934
+      },
+      "angleDeg": 43.9,
+      "strength": 0.9922,
+      "sourceTimeSeconds": 4.973,
+      "isCenter": false
+    },
+    {
+      "id": "pose_120",
+      "file": "poses/pose_120.webp",
+      "trackIndex": 120,
+      "direction": {
+        "x": 0.7071,
+        "y": 0.7071
+      },
+      "angleDeg": 45.0,
+      "strength": 0.9899,
+      "sourceTimeSeconds": 5.015,
+      "isCenter": false
+    },
+    {
+      "id": "pose_121",
+      "file": "poses/pose_121.webp",
+      "trackIndex": 121,
+      "direction": {
+        "x": 0.7071,
+        "y": 0.7071
+      },
+      "angleDeg": 45.0,
+      "strength": 0.9621,
+      "sourceTimeSeconds": 5.057,
+      "isCenter": false
+    },
+    {
+      "id": "pose_122",
+      "file": "poses/pose_122.webp",
+      "trackIndex": 122,
+      "direction": {
+        "x": 0.7071,
+        "y": 0.7071
+      },
+      "angleDeg": 45.0,
+      "strength": 0.9342,
+      "sourceTimeSeconds": 5.098,
+      "isCenter": false
+    },
+    {
+      "id": "pose_123",
+      "file": "poses/pose_123.webp",
+      "trackIndex": 123,
+      "direction": {
+        "x": 0.7071,
+        "y": 0.7071
+      },
+      "angleDeg": 45.0,
+      "strength": 0.9064,
+      "sourceTimeSeconds": 5.14,
+      "isCenter": false
+    },
+    {
+      "id": "pose_124",
+      "file": "poses/pose_124.webp",
+      "trackIndex": 124,
+      "direction": {
+        "x": 0.7071,
+        "y": 0.7071
+      },
+      "angleDeg": 45.0,
+      "strength": 0.8785,
+      "sourceTimeSeconds": 5.182,
+      "isCenter": false
+    },
+    {
+      "id": "pose_125",
+      "file": "poses/pose_125.webp",
+      "trackIndex": 125,
+      "direction": {
+        "x": 0.7071,
+        "y": 0.7071
+      },
+      "angleDeg": 45.0,
+      "strength": 0.8506,
+      "sourceTimeSeconds": 5.224,
+      "isCenter": false
+    },
+    {
+      "id": "pose_126",
+      "file": "poses/pose_126.webp",
+      "trackIndex": 126,
+      "direction": {
+        "x": 0.7071,
+        "y": 0.7071
+      },
+      "angleDeg": 45.0,
+      "strength": 0.8228,
+      "sourceTimeSeconds": 5.266,
+      "isCenter": false
+    },
+    {
+      "id": "pose_127",
+      "file": "poses/pose_127.webp",
+      "trackIndex": 127,
+      "direction": {
+        "x": 0.7071,
+        "y": 0.7071
+      },
+      "angleDeg": 45.0,
+      "strength": 0.7949,
+      "sourceTimeSeconds": 5.307,
+      "isCenter": false
+    },
+    {
+      "id": "pose_128",
+      "file": "poses/pose_128.webp",
+      "trackIndex": 128,
+      "direction": {
+        "x": 0.7071,
+        "y": 0.7071
+      },
+      "angleDeg": 45.0,
+      "strength": 0.7671,
+      "sourceTimeSeconds": 5.349,
+      "isCenter": false
+    },
+    {
+      "id": "pose_129",
+      "file": "poses/pose_129.webp",
+      "trackIndex": 129,
+      "direction": {
+        "x": 0.7071,
+        "y": 0.7071
+      },
+      "angleDeg": 45.0,
+      "strength": 0.7392,
+      "sourceTimeSeconds": 5.391,
+      "isCenter": false
+    },
+    {
+      "id": "pose_130",
+      "file": "poses/pose_130.webp",
+      "trackIndex": 130,
+      "direction": {
+        "x": 0.7071,
+        "y": 0.7071
+      },
+      "angleDeg": 45.0,
+      "strength": 0.7114,
+      "sourceTimeSeconds": 5.433,
+      "isCenter": false
+    },
+    {
+      "id": "pose_131",
+      "file": "poses/pose_131.webp",
+      "trackIndex": 131,
+      "direction": {
+        "x": 0.7071,
+        "y": 0.7071
+      },
+      "angleDeg": 45.0,
+      "strength": 0.6835,
+      "sourceTimeSeconds": 5.475,
+      "isCenter": false
+    },
+    {
+      "id": "pose_132",
+      "file": "poses/pose_132.webp",
+      "trackIndex": 132,
+      "direction": {
+        "x": 0.7071,
+        "y": 0.7071
+      },
+      "angleDeg": 45.0,
+      "strength": 0.6557,
+      "sourceTimeSeconds": 5.516,
+      "isCenter": false
+    },
+    {
+      "id": "pose_133",
+      "file": "poses/pose_133.webp",
+      "trackIndex": 133,
+      "direction": {
+        "x": 0.7071,
+        "y": 0.7071
+      },
+      "angleDeg": 45.0,
+      "strength": 0.6278,
+      "sourceTimeSeconds": 5.558,
+      "isCenter": false
+    },
+    {
+      "id": "pose_134",
+      "file": "poses/pose_134.webp",
+      "trackIndex": 134,
+      "direction": {
+        "x": 0.7071,
+        "y": 0.7071
+      },
+      "angleDeg": 45.0,
+      "strength": 0.5999,
+      "sourceTimeSeconds": 5.6,
+      "isCenter": false
+    },
+    {
+      "id": "pose_135",
+      "file": "poses/pose_135.webp",
+      "trackIndex": 135,
+      "direction": {
+        "x": 0.7071,
+        "y": 0.7071
+      },
+      "angleDeg": 45.0,
+      "strength": 0.5721,
+      "sourceTimeSeconds": 5.642,
+      "isCenter": false
+    },
+    {
+      "id": "pose_136",
+      "file": "poses/pose_136.webp",
+      "trackIndex": 136,
+      "direction": {
+        "x": 0.7071,
+        "y": 0.7071
+      },
+      "angleDeg": 45.0,
+      "strength": 0.5442,
+      "sourceTimeSeconds": 5.684,
+      "isCenter": false
+    },
+    {
+      "id": "pose_137",
+      "file": "poses/pose_137.webp",
+      "trackIndex": 137,
+      "direction": {
+        "x": 0.7071,
+        "y": 0.7071
+      },
+      "angleDeg": 45.0,
+      "strength": 0.5164,
+      "sourceTimeSeconds": 5.725,
+      "isCenter": false
+    },
+    {
+      "id": "pose_138",
+      "file": "poses/pose_138.webp",
+      "trackIndex": 138,
+      "direction": {
+        "x": 0.7071,
+        "y": 0.7071
+      },
+      "angleDeg": 45.0,
+      "strength": 0.4885,
+      "sourceTimeSeconds": 5.767,
+      "isCenter": false
+    },
+    {
+      "id": "pose_139",
+      "file": "poses/pose_139.webp",
+      "trackIndex": 139,
+      "direction": {
+        "x": 0.7071,
+        "y": 0.7071
+      },
+      "angleDeg": 45.0,
+      "strength": 0.4607,
+      "sourceTimeSeconds": 5.809,
+      "isCenter": false
+    },
+    {
+      "id": "pose_140",
+      "file": "poses/pose_140.webp",
+      "trackIndex": 140,
+      "direction": {
+        "x": 0.7071,
+        "y": 0.7071
+      },
+      "angleDeg": 45.0,
+      "strength": 0.4328,
+      "sourceTimeSeconds": 5.851,
+      "isCenter": false
+    },
+    {
+      "id": "pose_141",
+      "file": "poses/pose_141.webp",
+      "trackIndex": 141,
+      "direction": {
+        "x": 0.7071,
+        "y": 0.7071
+      },
+      "angleDeg": 45.0,
+      "strength": 0.4049,
+      "sourceTimeSeconds": 5.892,
+      "isCenter": false
+    },
+    {
+      "id": "pose_142",
+      "file": "poses/pose_142.webp",
+      "trackIndex": 142,
+      "direction": {
+        "x": 0.7071,
+        "y": 0.7071
+      },
+      "angleDeg": 45.0,
+      "strength": 0.3771,
+      "sourceTimeSeconds": 5.934,
+      "isCenter": false
+    },
+    {
+      "id": "pose_143",
+      "file": "poses/pose_143.webp",
+      "trackIndex": 143,
+      "direction": {
+        "x": 0.7071,
+        "y": 0.7071
+      },
+      "angleDeg": 45.0,
+      "strength": 0.3492,
+      "sourceTimeSeconds": 5.976,
+      "isCenter": false
+    },
+    {
+      "id": "pose_144",
+      "file": "poses/pose_144.webp",
+      "trackIndex": 144,
+      "direction": {
+        "x": 0.7071,
+        "y": 0.7071
+      },
+      "angleDeg": 45.0,
+      "strength": 0.3214,
+      "sourceTimeSeconds": 6.018,
+      "isCenter": false
+    },
+    {
+      "id": "pose_145",
+      "file": "poses/pose_145.webp",
+      "trackIndex": 145,
+      "direction": {
+        "x": 0.7071,
+        "y": 0.7071
+      },
+      "angleDeg": 45.0,
+      "strength": 0.2935,
+      "sourceTimeSeconds": 6.06,
+      "isCenter": false
+    },
+    {
+      "id": "pose_146",
+      "file": "poses/pose_146.webp",
+      "trackIndex": 146,
+      "direction": {
+        "x": 0.7071,
+        "y": 0.7071
+      },
+      "angleDeg": 45.0,
+      "strength": 0.2657,
+      "sourceTimeSeconds": 6.101,
+      "isCenter": false
+    },
+    {
+      "id": "pose_147",
+      "file": "poses/pose_147.webp",
+      "trackIndex": 147,
+      "direction": {
+        "x": 0.7071,
+        "y": 0.7071
+      },
+      "angleDeg": 45.0,
+      "strength": 0.2378,
+      "sourceTimeSeconds": 6.143,
+      "isCenter": false
+    },
+    {
+      "id": "pose_148",
+      "file": "poses/pose_148.webp",
+      "trackIndex": 148,
+      "direction": {
+        "x": 0.7071,
+        "y": 0.7071
+      },
+      "angleDeg": 45.0,
+      "strength": 0.21,
+      "sourceTimeSeconds": 6.185,
+      "isCenter": false
+    },
+    {
+      "id": "pose_149",
+      "file": "poses/pose_149.webp",
+      "trackIndex": 149,
+      "direction": {
+        "x": 0.7071,
+        "y": 0.7071
+      },
+      "angleDeg": 45.0,
+      "strength": 0.1821,
+      "sourceTimeSeconds": 6.227,
+      "isCenter": false
+    },
+    {
+      "id": "pose_150",
+      "file": "poses/pose_150.webp",
+      "trackIndex": 150,
+      "direction": {
+        "x": 0.7071,
+        "y": 0.7071
+      },
+      "angleDeg": 45.0,
+      "strength": 0.1542,
+      "sourceTimeSeconds": 6.269,
+      "isCenter": true
+    },
+    {
+      "id": "pose_151",
+      "file": "poses/pose_151.webp",
+      "trackIndex": 151,
+      "direction": {
+        "x": 0.7071,
+        "y": 0.7071
+      },
+      "angleDeg": 45.0,
+      "strength": 0.1264,
+      "sourceTimeSeconds": 6.31,
+      "isCenter": true
+    },
+    {
+      "id": "pose_152",
+      "file": "poses/pose_152.webp",
+      "trackIndex": 152,
+      "direction": {
+        "x": 0.7071,
+        "y": 0.7071
+      },
+      "angleDeg": 45.0,
+      "strength": 0.0985,
+      "sourceTimeSeconds": 6.352,
+      "isCenter": true
+    },
+    {
+      "id": "pose_153",
+      "file": "poses/pose_153.webp",
+      "trackIndex": 153,
+      "direction": {
+        "x": 0.7071,
+        "y": 0.7071
+      },
+      "angleDeg": 45.0,
+      "strength": 0.0707,
+      "sourceTimeSeconds": 6.394,
+      "isCenter": true
+    },
+    {
+      "id": "pose_154",
+      "file": "poses/pose_154.webp",
+      "trackIndex": 154,
+      "direction": {
+        "x": 0.7071,
+        "y": 0.7071
+      },
+      "angleDeg": 45.0,
+      "strength": 0.0428,
+      "sourceTimeSeconds": 6.436,
+      "isCenter": true
+    },
+    {
+      "id": "pose_155",
+      "file": "poses/pose_155.webp",
+      "trackIndex": 155,
+      "direction": {
+        "x": 0.7071,
+        "y": 0.7071
+      },
+      "angleDeg": 45.0,
+      "strength": 0.015,
+      "sourceTimeSeconds": 6.478,
+      "isCenter": true
+    },
+    {
+      "id": "pose_156",
+      "file": "poses/pose_156.webp",
+      "trackIndex": 156,
+      "direction": {
+        "x": 0.0,
+        "y": -1.0
+      },
+      "angleDeg": -90.0,
+      "strength": 0.0193,
+      "sourceTimeSeconds": 6.519,
+      "isCenter": true
+    },
+    {
+      "id": "pose_157",
+      "file": "poses/pose_157.webp",
+      "trackIndex": 157,
+      "direction": {
+        "x": 0.0,
+        "y": -1.0
+      },
+      "angleDeg": -90.0,
+      "strength": 0.0611,
+      "sourceTimeSeconds": 6.561,
+      "isCenter": true
+    },
+    {
+      "id": "pose_158",
+      "file": "poses/pose_158.webp",
+      "trackIndex": 158,
+      "direction": {
+        "x": 0.0,
+        "y": -1.0
+      },
+      "angleDeg": -90.0,
+      "strength": 0.1029,
+      "sourceTimeSeconds": 6.603,
+      "isCenter": true
+    },
+    {
+      "id": "pose_159",
+      "file": "poses/pose_159.webp",
+      "trackIndex": 159,
+      "direction": {
+        "x": 0.0,
+        "y": -1.0
+      },
+      "angleDeg": -90.0,
+      "strength": 0.1447,
+      "sourceTimeSeconds": 6.645,
+      "isCenter": true
+    },
+    {
+      "id": "pose_160",
+      "file": "poses/pose_160.webp",
+      "trackIndex": 160,
+      "direction": {
+        "x": 0.0,
+        "y": -1.0
+      },
+      "angleDeg": -90.0,
+      "strength": 0.1865,
+      "sourceTimeSeconds": 6.687,
+      "isCenter": false
+    },
+    {
+      "id": "pose_161",
+      "file": "poses/pose_161.webp",
+      "trackIndex": 161,
+      "direction": {
+        "x": 0.0,
+        "y": -1.0
+      },
+      "angleDeg": -90.0,
+      "strength": 0.2283,
+      "sourceTimeSeconds": 6.728,
+      "isCenter": false
+    },
+    {
+      "id": "pose_162",
+      "file": "poses/pose_162.webp",
+      "trackIndex": 162,
+      "direction": {
+        "x": 0.0,
+        "y": -1.0
+      },
+      "angleDeg": -90.0,
+      "strength": 0.2701,
+      "sourceTimeSeconds": 6.77,
+      "isCenter": false
+    },
+    {
+      "id": "pose_163",
+      "file": "poses/pose_163.webp",
+      "trackIndex": 163,
+      "direction": {
+        "x": 0.0,
+        "y": -1.0
+      },
+      "angleDeg": -90.0,
+      "strength": 0.3119,
+      "sourceTimeSeconds": 6.812,
+      "isCenter": false
+    },
+    {
+      "id": "pose_164",
+      "file": "poses/pose_164.webp",
+      "trackIndex": 164,
+      "direction": {
+        "x": 0.0,
+        "y": -1.0
+      },
+      "angleDeg": -90.0,
+      "strength": 0.3537,
+      "sourceTimeSeconds": 6.854,
+      "isCenter": false
+    },
+    {
+      "id": "pose_165",
+      "file": "poses/pose_165.webp",
+      "trackIndex": 165,
+      "direction": {
+        "x": 0.0,
+        "y": -1.0
+      },
+      "angleDeg": -90.0,
+      "strength": 0.3955,
+      "sourceTimeSeconds": 6.895,
+      "isCenter": false
+    },
+    {
+      "id": "pose_166",
+      "file": "poses/pose_166.webp",
+      "trackIndex": 166,
+      "direction": {
+        "x": 0.0,
+        "y": -1.0
+      },
+      "angleDeg": -90.0,
+      "strength": 0.4373,
+      "sourceTimeSeconds": 6.937,
+      "isCenter": false
+    },
+    {
+      "id": "pose_167",
+      "file": "poses/pose_167.webp",
+      "trackIndex": 167,
+      "direction": {
+        "x": 0.0,
+        "y": -1.0
+      },
+      "angleDeg": -90.0,
+      "strength": 0.479,
+      "sourceTimeSeconds": 6.979,
+      "isCenter": false
+    },
+    {
+      "id": "pose_168",
+      "file": "poses/pose_168.webp",
+      "trackIndex": 168,
+      "direction": {
+        "x": 0.0,
+        "y": -1.0
+      },
+      "angleDeg": -90.0,
+      "strength": 0.5208,
+      "sourceTimeSeconds": 7.021,
+      "isCenter": false
+    },
+    {
+      "id": "pose_169",
+      "file": "poses/pose_169.webp",
+      "trackIndex": 169,
+      "direction": {
+        "x": 0.0,
+        "y": -1.0
+      },
+      "angleDeg": -90.0,
+      "strength": 0.5626,
+      "sourceTimeSeconds": 7.063,
+      "isCenter": false
+    },
+    {
+      "id": "pose_170",
+      "file": "poses/pose_170.webp",
+      "trackIndex": 170,
+      "direction": {
+        "x": 0.0,
+        "y": -1.0
+      },
+      "angleDeg": -90.0,
+      "strength": 0.6044,
+      "sourceTimeSeconds": 7.104,
+      "isCenter": false
+    },
+    {
+      "id": "pose_171",
+      "file": "poses/pose_171.webp",
+      "trackIndex": 171,
+      "direction": {
+        "x": 0.0,
+        "y": -1.0
+      },
+      "angleDeg": -90.0,
+      "strength": 0.6462,
+      "sourceTimeSeconds": 7.146,
+      "isCenter": false
+    },
+    {
+      "id": "pose_172",
+      "file": "poses/pose_172.webp",
+      "trackIndex": 172,
+      "direction": {
+        "x": 0.0,
+        "y": -1.0
+      },
+      "angleDeg": -90.0,
+      "strength": 0.688,
+      "sourceTimeSeconds": 7.188,
+      "isCenter": false
+    },
+    {
+      "id": "pose_173",
+      "file": "poses/pose_173.webp",
+      "trackIndex": 173,
+      "direction": {
+        "x": 0.0,
+        "y": -1.0
+      },
+      "angleDeg": -90.0,
+      "strength": 0.7298,
+      "sourceTimeSeconds": 7.23,
+      "isCenter": false
+    },
+    {
+      "id": "pose_174",
+      "file": "poses/pose_174.webp",
+      "trackIndex": 174,
+      "direction": {
+        "x": 0.0,
+        "y": -1.0
+      },
+      "angleDeg": -90.0,
+      "strength": 0.7716,
+      "sourceTimeSeconds": 7.272,
+      "isCenter": false
+    },
+    {
+      "id": "pose_175",
+      "file": "poses/pose_175.webp",
+      "trackIndex": 175,
+      "direction": {
+        "x": 0.0,
+        "y": -1.0
+      },
+      "angleDeg": -90.0,
+      "strength": 0.8134,
+      "sourceTimeSeconds": 7.313,
+      "isCenter": false
+    },
+    {
+      "id": "pose_176",
+      "file": "poses/pose_176.webp",
+      "trackIndex": 176,
+      "direction": {
+        "x": 0.0,
+        "y": -1.0
+      },
+      "angleDeg": -90.0,
+      "strength": 0.8552,
+      "sourceTimeSeconds": 7.355,
+      "isCenter": false
+    },
+    {
+      "id": "pose_177",
+      "file": "poses/pose_177.webp",
+      "trackIndex": 177,
+      "direction": {
+        "x": 0.0,
+        "y": -1.0
+      },
+      "angleDeg": -90.0,
+      "strength": 0.8969,
+      "sourceTimeSeconds": 7.397,
+      "isCenter": false
+    },
+    {
+      "id": "pose_178",
+      "file": "poses/pose_178.webp",
+      "trackIndex": 178,
+      "direction": {
+        "x": 0.0,
+        "y": -1.0
+      },
+      "angleDeg": -90.0,
+      "strength": 0.9387,
+      "sourceTimeSeconds": 7.439,
+      "isCenter": false
+    },
+    {
+      "id": "pose_179",
+      "file": "poses/pose_179.webp",
+      "trackIndex": 179,
+      "direction": {
+        "x": 0.0,
+        "y": -1.0
+      },
+      "angleDeg": -90.0,
+      "strength": 0.9805,
+      "sourceTimeSeconds": 7.481,
+      "isCenter": false
+    },
+    {
+      "id": "pose_180",
+      "file": "poses/pose_180.webp",
+      "trackIndex": 180,
+      "direction": {
+        "x": -0.0164,
+        "y": -0.9999
+      },
+      "angleDeg": -90.94,
+      "strength": 0.962,
+      "sourceTimeSeconds": 7.522,
+      "isCenter": false
+    },
+    {
+      "id": "pose_181",
+      "file": "poses/pose_181.webp",
+      "trackIndex": 181,
+      "direction": {
+        "x": -0.0508,
+        "y": -0.9987
+      },
+      "angleDeg": -92.91,
+      "strength": 0.8917,
+      "sourceTimeSeconds": 7.564,
+      "isCenter": false
+    },
+    {
+      "id": "pose_182",
+      "file": "poses/pose_182.webp",
+      "trackIndex": 182,
+      "direction": {
+        "x": -0.091,
+        "y": -0.9958
+      },
+      "angleDeg": -95.22,
+      "strength": 0.8226,
+      "sourceTimeSeconds": 7.606,
+      "isCenter": false
+    },
+    {
+      "id": "pose_183",
+      "file": "poses/pose_183.webp",
+      "trackIndex": 183,
+      "direction": {
+        "x": -0.1383,
+        "y": -0.9904
+      },
+      "angleDeg": -97.95,
+      "strength": 0.7551,
+      "sourceTimeSeconds": 7.648,
+      "isCenter": false
+    },
+    {
+      "id": "pose_184",
+      "file": "poses/pose_184.webp",
+      "trackIndex": 184,
+      "direction": {
+        "x": -0.1942,
+        "y": -0.981
+      },
+      "angleDeg": -101.2,
+      "strength": 0.6897,
+      "sourceTimeSeconds": 7.689,
+      "isCenter": false
+    },
+    {
+      "id": "pose_185",
+      "file": "poses/pose_185.webp",
+      "trackIndex": 185,
+      "direction": {
+        "x": -0.2608,
+        "y": -0.9654
+      },
+      "angleDeg": -105.12,
+      "strength": 0.6269,
+      "sourceTimeSeconds": 7.731,
+      "isCenter": false
+    },
+    {
+      "id": "pose_186",
+      "file": "poses/pose_186.webp",
+      "trackIndex": 186,
+      "direction": {
+        "x": -0.3401,
+        "y": -0.9404
+      },
+      "angleDeg": -109.88,
+      "strength": 0.5677,
+      "sourceTimeSeconds": 7.773,
+      "isCenter": false
+    },
+    {
+      "id": "pose_187",
+      "file": "poses/pose_187.webp",
+      "trackIndex": 187,
+      "direction": {
+        "x": -0.4337,
+        "y": -0.9011
+      },
+      "angleDeg": -115.7,
+      "strength": 0.5133,
+      "sourceTimeSeconds": 7.815,
+      "isCenter": false
+    },
+    {
+      "id": "pose_188",
+      "file": "poses/pose_188.webp",
+      "trackIndex": 188,
+      "direction": {
+        "x": -0.5418,
+        "y": -0.8405
+      },
+      "angleDeg": -122.8,
+      "strength": 0.4654,
+      "sourceTimeSeconds": 7.857,
+      "isCenter": false
+    },
+    {
+      "id": "pose_189",
+      "file": "poses/pose_189.webp",
+      "trackIndex": 189,
+      "direction": {
+        "x": -0.6609,
+        "y": -0.7505
+      },
+      "angleDeg": -131.37,
+      "strength": 0.4262,
+      "sourceTimeSeconds": 7.898,
+      "isCenter": false
+    },
+    {
+      "id": "pose_190",
+      "file": "poses/pose_190.webp",
+      "trackIndex": 190,
+      "direction": {
+        "x": -0.7814,
+        "y": -0.624
+      },
+      "angleDeg": -141.39,
+      "strength": 0.3983,
+      "sourceTimeSeconds": 7.94,
+      "isCenter": false
+    },
+    {
+      "id": "pose_191",
+      "file": "poses/pose_191.webp",
+      "trackIndex": 191,
+      "direction": {
+        "x": -0.8872,
+        "y": -0.4613
+      },
+      "angleDeg": -152.53,
+      "strength": 0.3841,
+      "sourceTimeSeconds": 7.982,
+      "isCenter": false
+    },
+    {
+      "id": "pose_192",
+      "file": "poses/pose_192.webp",
+      "trackIndex": 192,
+      "direction": {
+        "x": -0.9615,
+        "y": -0.2748
+      },
+      "angleDeg": -164.05,
+      "strength": 0.3852,
+      "sourceTimeSeconds": 8.024,
+      "isCenter": false
+    },
+    {
+      "id": "pose_193",
+      "file": "poses/pose_193.webp",
+      "trackIndex": 193,
+      "direction": {
+        "x": -0.9963,
+        "y": -0.086
+      },
+      "angleDeg": -175.07,
+      "strength": 0.4014,
+      "sourceTimeSeconds": 8.066,
+      "isCenter": false
+    },
+    {
+      "id": "pose_194",
+      "file": "poses/pose_194.webp",
+      "trackIndex": 194,
+      "direction": {
+        "x": -0.9963,
+        "y": 0.0854
+      },
+      "angleDeg": 175.1,
+      "strength": 0.431,
+      "sourceTimeSeconds": 8.107,
+      "isCenter": false
+    },
+    {
+      "id": "pose_195",
+      "file": "poses/pose_195.webp",
+      "trackIndex": 195,
+      "direction": {
+        "x": -0.9733,
+        "y": 0.2294
+      },
+      "angleDeg": 166.74,
+      "strength": 0.4715,
+      "sourceTimeSeconds": 8.149,
+      "isCenter": false
+    },
+    {
+      "id": "pose_196",
+      "file": "poses/pose_196.webp",
+      "trackIndex": 196,
+      "direction": {
+        "x": -0.9386,
+        "y": 0.3449
+      },
+      "angleDeg": 159.83,
+      "strength": 0.5204,
+      "sourceTimeSeconds": 8.191,
+      "isCenter": false
+    },
+    {
+      "id": "pose_197",
+      "file": "poses/pose_197.webp",
+      "trackIndex": 197,
+      "direction": {
+        "x": -0.9001,
+        "y": 0.4358
+      },
+      "angleDeg": 154.17,
+      "strength": 0.5756,
+      "sourceTimeSeconds": 8.233,
+      "isCenter": false
+    },
+    {
+      "id": "pose_198",
+      "file": "poses/pose_198.webp",
+      "trackIndex": 198,
+      "direction": {
+        "x": -0.8619,
+        "y": 0.5071
+      },
+      "angleDeg": 149.53,
+      "strength": 0.6353,
+      "sourceTimeSeconds": 8.275,
+      "isCenter": false
+    },
+    {
+      "id": "pose_199",
+      "file": "poses/pose_199.webp",
+      "trackIndex": 199,
+      "direction": {
+        "x": -0.8262,
+        "y": 0.5633
+      },
+      "angleDeg": 145.71,
+      "strength": 0.6985,
+      "sourceTimeSeconds": 8.316,
+      "isCenter": false
+    },
+    {
+      "id": "pose_200",
+      "file": "poses/pose_200.webp",
+      "trackIndex": 200,
+      "direction": {
+        "x": -0.7938,
+        "y": 0.6082
+      },
+      "angleDeg": 142.54,
+      "strength": 0.7643,
+      "sourceTimeSeconds": 8.358,
+      "isCenter": false
+    },
+    {
+      "id": "pose_201",
+      "file": "poses/pose_201.webp",
+      "trackIndex": 201,
+      "direction": {
+        "x": -0.7647,
+        "y": 0.6444
+      },
+      "angleDeg": 139.88,
+      "strength": 0.832,
+      "sourceTimeSeconds": 8.4,
+      "isCenter": false
+    },
+    {
+      "id": "pose_202",
+      "file": "poses/pose_202.webp",
+      "trackIndex": 202,
+      "direction": {
+        "x": -0.7387,
+        "y": 0.674
+      },
+      "angleDeg": 137.62,
+      "strength": 0.9013,
+      "sourceTimeSeconds": 8.442,
+      "isCenter": false
+    },
+    {
+      "id": "pose_203",
+      "file": "poses/pose_203.webp",
+      "trackIndex": 203,
+      "direction": {
+        "x": -0.7155,
+        "y": 0.6986
+      },
+      "angleDeg": 135.69,
+      "strength": 0.9718,
+      "sourceTimeSeconds": 8.484,
+      "isCenter": false
+    },
+    {
+      "id": "pose_204",
+      "file": "poses/pose_204.webp",
+      "trackIndex": 204,
+      "direction": {
+        "x": -0.691,
+        "y": 0.7229
+      },
+      "angleDeg": 133.71,
+      "strength": 0.9908,
+      "sourceTimeSeconds": 8.525,
+      "isCenter": false
+    },
+    {
+      "id": "pose_205",
+      "file": "poses/pose_205.webp",
+      "trackIndex": 205,
+      "direction": {
+        "x": -0.6629,
+        "y": 0.7487
+      },
+      "angleDeg": 131.52,
+      "strength": 0.9771,
+      "sourceTimeSeconds": 8.567,
+      "isCenter": false
+    },
+    {
+      "id": "pose_206",
+      "file": "poses/pose_206.webp",
+      "trackIndex": 206,
+      "direction": {
+        "x": -0.633,
+        "y": 0.7741
+      },
+      "angleDeg": 129.28,
+      "strength": 0.9648,
+      "sourceTimeSeconds": 8.609,
+      "isCenter": false
+    },
+    {
+      "id": "pose_207",
+      "file": "poses/pose_207.webp",
+      "trackIndex": 207,
+      "direction": {
+        "x": -0.6015,
+        "y": 0.7989
+      },
+      "angleDeg": 126.98,
+      "strength": 0.9541,
+      "sourceTimeSeconds": 8.651,
+      "isCenter": false
+    },
+    {
+      "id": "pose_208",
+      "file": "poses/pose_208.webp",
+      "trackIndex": 208,
+      "direction": {
+        "x": -0.5682,
+        "y": 0.8229
+      },
+      "angleDeg": 124.63,
+      "strength": 0.9449,
+      "sourceTimeSeconds": 8.692,
+      "isCenter": false
+    },
+    {
+      "id": "pose_209",
+      "file": "poses/pose_209.webp",
+      "trackIndex": 209,
+      "direction": {
+        "x": -0.5334,
+        "y": 0.8458
+      },
+      "angleDeg": 122.24,
+      "strength": 0.9373,
+      "sourceTimeSeconds": 8.734,
+      "isCenter": false
+    },
+    {
+      "id": "pose_210",
+      "file": "poses/pose_210.webp",
+      "trackIndex": 210,
+      "direction": {
+        "x": -0.4972,
+        "y": 0.8677
+      },
+      "angleDeg": 119.81,
+      "strength": 0.9314,
+      "sourceTimeSeconds": 8.776,
+      "isCenter": false
+    },
+    {
+      "id": "pose_211",
+      "file": "poses/pose_211.webp",
+      "trackIndex": 211,
+      "direction": {
+        "x": -0.4596,
+        "y": 0.8881
+      },
+      "angleDeg": 117.36,
+      "strength": 0.9271,
+      "sourceTimeSeconds": 8.818,
+      "isCenter": false
+    },
+    {
+      "id": "pose_212",
+      "file": "poses/pose_212.webp",
+      "trackIndex": 212,
+      "direction": {
+        "x": -0.4209,
+        "y": 0.9071
+      },
+      "angleDeg": 114.89,
+      "strength": 0.9246,
+      "sourceTimeSeconds": 8.86,
+      "isCenter": false
+    },
+    {
+      "id": "pose_213",
+      "file": "poses/pose_213.webp",
+      "trackIndex": 213,
+      "direction": {
+        "x": -0.3813,
+        "y": 0.9245
+      },
+      "angleDeg": 112.41,
+      "strength": 0.9238,
+      "sourceTimeSeconds": 8.901,
+      "isCenter": false
+    },
+    {
+      "id": "pose_214",
+      "file": "poses/pose_214.webp",
+      "trackIndex": 214,
+      "direction": {
+        "x": -0.341,
+        "y": 0.9401
+      },
+      "angleDeg": 109.94,
+      "strength": 0.9247,
+      "sourceTimeSeconds": 8.943,
+      "isCenter": false
+    },
+    {
+      "id": "pose_215",
+      "file": "poses/pose_215.webp",
+      "trackIndex": 215,
+      "direction": {
+        "x": -0.3002,
+        "y": 0.9539
+      },
+      "angleDeg": 107.47,
+      "strength": 0.9274,
+      "sourceTimeSeconds": 8.985,
+      "isCenter": false
+    },
+    {
+      "id": "pose_216",
+      "file": "poses/pose_216.webp",
+      "trackIndex": 216,
+      "direction": {
+        "x": -0.2591,
+        "y": 0.9658
+      },
+      "angleDeg": 105.02,
+      "strength": 0.9318,
+      "sourceTimeSeconds": 9.027,
+      "isCenter": false
+    },
+    {
+      "id": "pose_217",
+      "file": "poses/pose_217.webp",
+      "trackIndex": 217,
+      "direction": {
+        "x": -0.2181,
+        "y": 0.9759
+      },
+      "angleDeg": 102.6,
+      "strength": 0.9378,
+      "sourceTimeSeconds": 9.069,
+      "isCenter": false
+    },
+    {
+      "id": "pose_218",
+      "file": "poses/pose_218.webp",
+      "trackIndex": 218,
+      "direction": {
+        "x": -0.1772,
+        "y": 0.9842
+      },
+      "angleDeg": 100.21,
+      "strength": 0.9455,
+      "sourceTimeSeconds": 9.11,
+      "isCenter": false
+    },
+    {
+      "id": "pose_219",
+      "file": "poses/pose_219.webp",
+      "trackIndex": 219,
+      "direction": {
+        "x": -0.1368,
+        "y": 0.9906
+      },
+      "angleDeg": 97.86,
+      "strength": 0.9548,
+      "sourceTimeSeconds": 9.152,
+      "isCenter": false
+    },
+    {
+      "id": "pose_220",
+      "file": "poses/pose_220.webp",
+      "trackIndex": 220,
+      "direction": {
+        "x": -0.0971,
+        "y": 0.9953
+      },
+      "angleDeg": 95.57,
+      "strength": 0.9657,
+      "sourceTimeSeconds": 9.194,
+      "isCenter": false
+    },
+    {
+      "id": "pose_221",
+      "file": "poses/pose_221.webp",
+      "trackIndex": 221,
+      "direction": {
+        "x": -0.0581,
+        "y": 0.9983
+      },
+      "angleDeg": 93.33,
+      "strength": 0.9781,
+      "sourceTimeSeconds": 9.236,
+      "isCenter": false
+    },
+    {
+      "id": "pose_222",
+      "file": "poses/pose_222.webp",
+      "trackIndex": 222,
+      "direction": {
+        "x": -0.02,
+        "y": 0.9998
+      },
+      "angleDeg": 91.15,
+      "strength": 0.992,
+      "sourceTimeSeconds": 9.278,
+      "isCenter": false
+    },
+    {
+      "id": "pose_223",
+      "file": "poses/pose_223.webp",
+      "trackIndex": 223,
+      "direction": {
+        "x": 0.0,
+        "y": 1.0
+      },
+      "angleDeg": 90.0,
+      "strength": 0.9839,
+      "sourceTimeSeconds": 9.319,
+      "isCenter": false
+    },
+    {
+      "id": "pose_224",
+      "file": "poses/pose_224.webp",
+      "trackIndex": 224,
+      "direction": {
+        "x": 0.0,
+        "y": 1.0
+      },
+      "angleDeg": 90.0,
+      "strength": 0.9491,
+      "sourceTimeSeconds": 9.361,
+      "isCenter": false
+    },
+    {
+      "id": "pose_225",
+      "file": "poses/pose_225.webp",
+      "trackIndex": 225,
+      "direction": {
+        "x": 0.0,
+        "y": 1.0
+      },
+      "angleDeg": 90.0,
+      "strength": 0.9142,
+      "sourceTimeSeconds": 9.403,
+      "isCenter": false
+    },
+    {
+      "id": "pose_226",
+      "file": "poses/pose_226.webp",
+      "trackIndex": 226,
+      "direction": {
+        "x": 0.0,
+        "y": 1.0
+      },
+      "angleDeg": 90.0,
+      "strength": 0.8794,
+      "sourceTimeSeconds": 9.445,
+      "isCenter": false
+    },
+    {
+      "id": "pose_227",
+      "file": "poses/pose_227.webp",
+      "trackIndex": 227,
+      "direction": {
+        "x": 0.0,
+        "y": 1.0
+      },
+      "angleDeg": 90.0,
+      "strength": 0.8446,
+      "sourceTimeSeconds": 9.486,
+      "isCenter": false
+    },
+    {
+      "id": "pose_228",
+      "file": "poses/pose_228.webp",
+      "trackIndex": 228,
+      "direction": {
+        "x": 0.0,
+        "y": 1.0
+      },
+      "angleDeg": 90.0,
+      "strength": 0.8098,
+      "sourceTimeSeconds": 9.528,
+      "isCenter": false
+    },
+    {
+      "id": "pose_229",
+      "file": "poses/pose_229.webp",
+      "trackIndex": 229,
+      "direction": {
+        "x": 0.0,
+        "y": 1.0
+      },
+      "angleDeg": 90.0,
+      "strength": 0.7749,
+      "sourceTimeSeconds": 9.57,
+      "isCenter": false
+    },
+    {
+      "id": "pose_230",
+      "file": "poses/pose_230.webp",
+      "trackIndex": 230,
+      "direction": {
+        "x": 0.0,
+        "y": 1.0
+      },
+      "angleDeg": 90.0,
+      "strength": 0.7401,
+      "sourceTimeSeconds": 9.612,
+      "isCenter": false
+    },
+    {
+      "id": "pose_231",
+      "file": "poses/pose_231.webp",
+      "trackIndex": 231,
+      "direction": {
+        "x": 0.0,
+        "y": 1.0
+      },
+      "angleDeg": 90.0,
+      "strength": 0.7053,
+      "sourceTimeSeconds": 9.654,
+      "isCenter": false
+    },
+    {
+      "id": "pose_232",
+      "file": "poses/pose_232.webp",
+      "trackIndex": 232,
+      "direction": {
+        "x": 0.0,
+        "y": 1.0
+      },
+      "angleDeg": 90.0,
+      "strength": 0.6705,
+      "sourceTimeSeconds": 9.695,
+      "isCenter": false
+    },
+    {
+      "id": "pose_233",
+      "file": "poses/pose_233.webp",
+      "trackIndex": 233,
+      "direction": {
+        "x": 0.0,
+        "y": 1.0
+      },
+      "angleDeg": 90.0,
+      "strength": 0.6356,
+      "sourceTimeSeconds": 9.737,
+      "isCenter": false
+    },
+    {
+      "id": "pose_234",
+      "file": "poses/pose_234.webp",
+      "trackIndex": 234,
+      "direction": {
+        "x": 0.0,
+        "y": 1.0
+      },
+      "angleDeg": 90.0,
+      "strength": 0.6008,
+      "sourceTimeSeconds": 9.779,
+      "isCenter": false
+    },
+    {
+      "id": "pose_235",
+      "file": "poses/pose_235.webp",
+      "trackIndex": 235,
+      "direction": {
+        "x": 0.0,
+        "y": 1.0
+      },
+      "angleDeg": 90.0,
+      "strength": 0.566,
+      "sourceTimeSeconds": 9.821,
+      "isCenter": false
+    },
+    {
+      "id": "pose_236",
+      "file": "poses/pose_236.webp",
+      "trackIndex": 236,
+      "direction": {
+        "x": 0.0,
+        "y": 1.0
+      },
+      "angleDeg": 90.0,
+      "strength": 0.5312,
+      "sourceTimeSeconds": 9.863,
+      "isCenter": false
+    },
+    {
+      "id": "pose_237",
+      "file": "poses/pose_237.webp",
+      "trackIndex": 237,
+      "direction": {
+        "x": 0.0,
+        "y": 1.0
+      },
+      "angleDeg": 90.0,
+      "strength": 0.4963,
+      "sourceTimeSeconds": 9.904,
+      "isCenter": false
+    },
+    {
+      "id": "pose_238",
+      "file": "poses/pose_238.webp",
+      "trackIndex": 238,
+      "direction": {
+        "x": 0.0,
+        "y": 1.0
+      },
+      "angleDeg": 90.0,
+      "strength": 0.4615,
+      "sourceTimeSeconds": 9.946,
+      "isCenter": false
+    },
+    {
+      "id": "pose_239",
+      "file": "poses/pose_239.webp",
+      "trackIndex": 239,
+      "direction": {
+        "x": 0.0,
+        "y": 1.0
+      },
+      "angleDeg": 90.0,
+      "strength": 0.4267,
+      "sourceTimeSeconds": 9.988,
+      "isCenter": false
+    },
+    {
+      "id": "pose_240",
+      "file": "poses/pose_240.webp",
+      "trackIndex": 240,
+      "direction": {
+        "x": 0.0,
+        "y": 1.0
+      },
+      "angleDeg": 90.0,
+      "strength": 0.3919,
+      "sourceTimeSeconds": 10.03,
+      "isCenter": false
+    },
+    {
+      "id": "pose_241",
+      "file": "poses/pose_241.webp",
+      "trackIndex": 241,
+      "direction": {
+        "x": 0.0,
+        "y": 1.0
+      },
+      "angleDeg": 90.0,
+      "strength": 0.357,
+      "sourceTimeSeconds": 10.072,
+      "isCenter": false
+    },
+    {
+      "id": "pose_242",
+      "file": "poses/pose_242.webp",
+      "trackIndex": 242,
+      "direction": {
+        "x": 0.0,
+        "y": 1.0
+      },
+      "angleDeg": 90.0,
+      "strength": 0.3222,
+      "sourceTimeSeconds": 10.113,
+      "isCenter": false
+    },
+    {
+      "id": "pose_243",
+      "file": "poses/pose_243.webp",
+      "trackIndex": 243,
+      "direction": {
+        "x": 0.0,
+        "y": 1.0
+      },
+      "angleDeg": 90.0,
+      "strength": 0.2874,
+      "sourceTimeSeconds": 10.155,
+      "isCenter": false
+    },
+    {
+      "id": "pose_244",
+      "file": "poses/pose_244.webp",
+      "trackIndex": 244,
+      "direction": {
+        "x": 0.0,
+        "y": 1.0
+      },
+      "angleDeg": 90.0,
+      "strength": 0.2526,
+      "sourceTimeSeconds": 10.197,
+      "isCenter": false
+    },
+    {
+      "id": "pose_245",
+      "file": "poses/pose_245.webp",
+      "trackIndex": 245,
+      "direction": {
+        "x": 0.0,
+        "y": 1.0
+      },
+      "angleDeg": 90.0,
+      "strength": 0.2177,
+      "sourceTimeSeconds": 10.239,
+      "isCenter": false
+    },
+    {
+      "id": "pose_246",
+      "file": "poses/pose_246.webp",
+      "trackIndex": 246,
+      "direction": {
+        "x": 0.0,
+        "y": 1.0
+      },
+      "angleDeg": 90.0,
+      "strength": 0.1829,
+      "sourceTimeSeconds": 10.281,
+      "isCenter": false
+    },
+    {
+      "id": "pose_247",
+      "file": "poses/pose_247.webp",
+      "trackIndex": 247,
+      "direction": {
+        "x": 0.0,
+        "y": 1.0
+      },
+      "angleDeg": 90.0,
+      "strength": 0.1481,
+      "sourceTimeSeconds": 10.322,
+      "isCenter": true
+    },
+    {
+      "id": "pose_248",
+      "file": "poses/pose_248.webp",
+      "trackIndex": 248,
+      "direction": {
+        "x": 0.0,
+        "y": 1.0
+      },
+      "angleDeg": 90.0,
+      "strength": 0.1133,
+      "sourceTimeSeconds": 10.364,
+      "isCenter": true
+    },
+    {
+      "id": "pose_249",
+      "file": "poses/pose_249.webp",
+      "trackIndex": 249,
+      "direction": {
+        "x": 0.0,
+        "y": 1.0
+      },
+      "angleDeg": 90.0,
+      "strength": 0.0784,
+      "sourceTimeSeconds": 10.406,
+      "isCenter": true
+    },
+    {
+      "id": "pose_250",
+      "file": "poses/pose_250.webp",
+      "trackIndex": 250,
+      "direction": {
+        "x": 0.0,
+        "y": 1.0
+      },
+      "angleDeg": 90.0,
+      "strength": 0.0436,
+      "sourceTimeSeconds": 10.448,
+      "isCenter": true
+    },
+    {
+      "id": "pose_251",
+      "file": "poses/pose_251.webp",
+      "trackIndex": 251,
+      "direction": {
+        "x": 0.0,
+        "y": 1.0
+      },
+      "angleDeg": 90.0,
+      "strength": 0.0088,
+      "sourceTimeSeconds": 10.489,
+      "isCenter": true
+    },
+    {
+      "id": "pose_252",
+      "file": "poses/pose_252.webp",
+      "trackIndex": 252,
+      "direction": {
+        "x": -0.7071,
+        "y": -0.7071
+      },
+      "angleDeg": -135.0,
+      "strength": 0.0312,
+      "sourceTimeSeconds": 10.531,
+      "isCenter": true
+    },
+    {
+      "id": "pose_253",
+      "file": "poses/pose_253.webp",
+      "trackIndex": 253,
+      "direction": {
+        "x": -0.7071,
+        "y": -0.7071
+      },
+      "angleDeg": -135.0,
+      "strength": 0.073,
+      "sourceTimeSeconds": 10.573,
+      "isCenter": true
+    },
+    {
+      "id": "pose_254",
+      "file": "poses/pose_254.webp",
+      "trackIndex": 254,
+      "direction": {
+        "x": -0.7071,
+        "y": -0.7071
+      },
+      "angleDeg": -135.0,
+      "strength": 0.1148,
+      "sourceTimeSeconds": 10.615,
+      "isCenter": true
+    },
+    {
+      "id": "pose_255",
+      "file": "poses/pose_255.webp",
+      "trackIndex": 255,
+      "direction": {
+        "x": -0.7071,
+        "y": -0.7071
+      },
+      "angleDeg": -135.0,
+      "strength": 0.1566,
+      "sourceTimeSeconds": 10.657,
+      "isCenter": true
+    },
+    {
+      "id": "pose_256",
+      "file": "poses/pose_256.webp",
+      "trackIndex": 256,
+      "direction": {
+        "x": -0.7071,
+        "y": -0.7071
+      },
+      "angleDeg": -135.0,
+      "strength": 0.1984,
+      "sourceTimeSeconds": 10.698,
+      "isCenter": false
+    },
+    {
+      "id": "pose_257",
+      "file": "poses/pose_257.webp",
+      "trackIndex": 257,
+      "direction": {
+        "x": -0.7071,
+        "y": -0.7071
+      },
+      "angleDeg": -135.0,
+      "strength": 0.2402,
+      "sourceTimeSeconds": 10.74,
+      "isCenter": false
+    },
+    {
+      "id": "pose_258",
+      "file": "poses/pose_258.webp",
+      "trackIndex": 258,
+      "direction": {
+        "x": -0.7071,
+        "y": -0.7071
+      },
+      "angleDeg": -135.0,
+      "strength": 0.282,
+      "sourceTimeSeconds": 10.782,
+      "isCenter": false
+    },
+    {
+      "id": "pose_259",
+      "file": "poses/pose_259.webp",
+      "trackIndex": 259,
+      "direction": {
+        "x": -0.7071,
+        "y": -0.7071
+      },
+      "angleDeg": -135.0,
+      "strength": 0.3237,
+      "sourceTimeSeconds": 10.824,
+      "isCenter": false
+    },
+    {
+      "id": "pose_260",
+      "file": "poses/pose_260.webp",
+      "trackIndex": 260,
+      "direction": {
+        "x": -0.7071,
+        "y": -0.7071
+      },
+      "angleDeg": -135.0,
+      "strength": 0.3655,
+      "sourceTimeSeconds": 10.866,
+      "isCenter": false
+    },
+    {
+      "id": "pose_261",
+      "file": "poses/pose_261.webp",
+      "trackIndex": 261,
+      "direction": {
+        "x": -0.7071,
+        "y": -0.7071
+      },
+      "angleDeg": -135.0,
+      "strength": 0.4073,
+      "sourceTimeSeconds": 10.907,
+      "isCenter": false
+    },
+    {
+      "id": "pose_262",
+      "file": "poses/pose_262.webp",
+      "trackIndex": 262,
+      "direction": {
+        "x": -0.7071,
+        "y": -0.7071
+      },
+      "angleDeg": -135.0,
+      "strength": 0.4491,
+      "sourceTimeSeconds": 10.949,
+      "isCenter": false
+    },
+    {
+      "id": "pose_263",
+      "file": "poses/pose_263.webp",
+      "trackIndex": 263,
+      "direction": {
+        "x": -0.7071,
+        "y": -0.7071
+      },
+      "angleDeg": -135.0,
+      "strength": 0.4909,
+      "sourceTimeSeconds": 10.991,
+      "isCenter": false
+    },
+    {
+      "id": "pose_264",
+      "file": "poses/pose_264.webp",
+      "trackIndex": 264,
+      "direction": {
+        "x": -0.7071,
+        "y": -0.7071
+      },
+      "angleDeg": -135.0,
+      "strength": 0.5327,
+      "sourceTimeSeconds": 11.033,
+      "isCenter": false
+    },
+    {
+      "id": "pose_265",
+      "file": "poses/pose_265.webp",
+      "trackIndex": 265,
+      "direction": {
+        "x": -0.7071,
+        "y": -0.7071
+      },
+      "angleDeg": -135.0,
+      "strength": 0.5744,
+      "sourceTimeSeconds": 11.075,
+      "isCenter": false
+    },
+    {
+      "id": "pose_266",
+      "file": "poses/pose_266.webp",
+      "trackIndex": 266,
+      "direction": {
+        "x": -0.7071,
+        "y": -0.7071
+      },
+      "angleDeg": -135.0,
+      "strength": 0.6162,
+      "sourceTimeSeconds": 11.116,
+      "isCenter": false
+    },
+    {
+      "id": "pose_267",
+      "file": "poses/pose_267.webp",
+      "trackIndex": 267,
+      "direction": {
+        "x": -0.7071,
+        "y": -0.7071
+      },
+      "angleDeg": -135.0,
+      "strength": 0.658,
+      "sourceTimeSeconds": 11.158,
+      "isCenter": false
+    },
+    {
+      "id": "pose_268",
+      "file": "poses/pose_268.webp",
+      "trackIndex": 268,
+      "direction": {
+        "x": -0.7071,
+        "y": -0.7071
+      },
+      "angleDeg": -135.0,
+      "strength": 0.6998,
+      "sourceTimeSeconds": 11.2,
+      "isCenter": false
+    },
+    {
+      "id": "pose_269",
+      "file": "poses/pose_269.webp",
+      "trackIndex": 269,
+      "direction": {
+        "x": -0.7071,
+        "y": -0.7071
+      },
+      "angleDeg": -135.0,
+      "strength": 0.7416,
+      "sourceTimeSeconds": 11.242,
+      "isCenter": false
+    },
+    {
+      "id": "pose_270",
+      "file": "poses/pose_270.webp",
+      "trackIndex": 270,
+      "direction": {
+        "x": -0.7071,
+        "y": -0.7071
+      },
+      "angleDeg": -135.0,
+      "strength": 0.7834,
+      "sourceTimeSeconds": 11.283,
+      "isCenter": false
+    },
+    {
+      "id": "pose_271",
+      "file": "poses/pose_271.webp",
+      "trackIndex": 271,
+      "direction": {
+        "x": -0.7071,
+        "y": -0.7071
+      },
+      "angleDeg": -135.0,
+      "strength": 0.8251,
+      "sourceTimeSeconds": 11.325,
+      "isCenter": false
+    },
+    {
+      "id": "pose_272",
+      "file": "poses/pose_272.webp",
+      "trackIndex": 272,
+      "direction": {
+        "x": -0.7071,
+        "y": -0.7071
+      },
+      "angleDeg": -135.0,
+      "strength": 0.8669,
+      "sourceTimeSeconds": 11.367,
+      "isCenter": false
+    },
+    {
+      "id": "pose_273",
+      "file": "poses/pose_273.webp",
+      "trackIndex": 273,
+      "direction": {
+        "x": -0.7071,
+        "y": -0.7071
+      },
+      "angleDeg": -135.0,
+      "strength": 0.9087,
+      "sourceTimeSeconds": 11.409,
+      "isCenter": false
+    },
+    {
+      "id": "pose_274",
+      "file": "poses/pose_274.webp",
+      "trackIndex": 274,
+      "direction": {
+        "x": -0.7071,
+        "y": -0.7071
+      },
+      "angleDeg": -135.0,
+      "strength": 0.9505,
+      "sourceTimeSeconds": 11.451,
+      "isCenter": false
+    },
+    {
+      "id": "pose_275",
+      "file": "poses/pose_275.webp",
+      "trackIndex": 275,
+      "direction": {
+        "x": -0.7071,
+        "y": -0.7071
+      },
+      "angleDeg": -135.0,
+      "strength": 0.9923,
+      "sourceTimeSeconds": 11.492,
+      "isCenter": false
+    },
+    {
+      "id": "pose_276",
+      "file": "poses/pose_276.webp",
+      "trackIndex": 276,
+      "direction": {
+        "x": -0.6714,
+        "y": -0.7411
+      },
+      "angleDeg": -132.17,
+      "strength": 0.981,
+      "sourceTimeSeconds": 11.534,
+      "isCenter": false
+    },
+    {
+      "id": "pose_277",
+      "file": "poses/pose_277.webp",
+      "trackIndex": 277,
+      "direction": {
+        "x": -0.6236,
+        "y": -0.7817
+      },
+      "angleDeg": -128.58,
+      "strength": 0.9614,
+      "sourceTimeSeconds": 11.576,
+      "isCenter": false
+    },
+    {
+      "id": "pose_278",
+      "file": "poses/pose_278.webp",
+      "trackIndex": 278,
+      "direction": {
+        "x": -0.5715,
+        "y": -0.8206
+      },
+      "angleDeg": -124.85,
+      "strength": 0.9457,
+      "sourceTimeSeconds": 11.618,
+      "isCenter": false
+    },
+    {
+      "id": "pose_279",
+      "file": "poses/pose_279.webp",
+      "trackIndex": 279,
+      "direction": {
+        "x": -0.5153,
+        "y": -0.857
+      },
+      "angleDeg": -121.02,
+      "strength": 0.9341,
+      "sourceTimeSeconds": 11.66,
+      "isCenter": false
+    },
+    {
+      "id": "pose_280",
+      "file": "poses/pose_280.webp",
+      "trackIndex": 280,
+      "direction": {
+        "x": -0.4556,
+        "y": -0.8902
+      },
+      "angleDeg": -117.1,
+      "strength": 0.9268,
+      "sourceTimeSeconds": 11.701,
+      "isCenter": false
+    },
+    {
+      "id": "pose_281",
+      "file": "poses/pose_281.webp",
+      "trackIndex": 281,
+      "direction": {
+        "x": -0.3931,
+        "y": -0.9195
+      },
+      "angleDeg": -113.15,
+      "strength": 0.9239,
+      "sourceTimeSeconds": 11.743,
+      "isCenter": false
+    },
+    {
+      "id": "pose_282",
+      "file": "poses/pose_282.webp",
+      "trackIndex": 282,
+      "direction": {
+        "x": -0.3286,
+        "y": -0.9445
+      },
+      "angleDeg": -109.18,
+      "strength": 0.9254,
+      "sourceTimeSeconds": 11.785,
+      "isCenter": false
+    },
+    {
+      "id": "pose_283",
+      "file": "poses/pose_283.webp",
+      "trackIndex": 283,
+      "direction": {
+        "x": -0.263,
+        "y": -0.9648
+      },
+      "angleDeg": -105.25,
+      "strength": 0.9313,
+      "sourceTimeSeconds": 11.827,
+      "isCenter": false
+    },
+    {
+      "id": "pose_284",
+      "file": "poses/pose_284.webp",
+      "trackIndex": 284,
+      "direction": {
+        "x": -0.1974,
+        "y": -0.9803
+      },
+      "angleDeg": -101.39,
+      "strength": 0.9415,
+      "sourceTimeSeconds": 11.869,
+      "isCenter": false
+    },
+    {
+      "id": "pose_285",
+      "file": "poses/pose_285.webp",
+      "trackIndex": 285,
+      "direction": {
+        "x": -0.1326,
+        "y": -0.9912
+      },
+      "angleDeg": -97.62,
+      "strength": 0.9559,
+      "sourceTimeSeconds": 11.91,
+      "isCenter": false
+    },
+    {
+      "id": "pose_286",
+      "file": "poses/pose_286.webp",
+      "trackIndex": 286,
+      "direction": {
+        "x": -0.0695,
+        "y": -0.9976
+      },
+      "angleDeg": -93.98,
+      "strength": 0.9743,
+      "sourceTimeSeconds": 11.952,
+      "isCenter": false
+    },
+    {
+      "id": "pose_287",
+      "file": "poses/pose_287.webp",
+      "trackIndex": 287,
+      "direction": {
+        "x": -0.0086,
+        "y": -1.0
+      },
+      "angleDeg": -90.49,
+      "strength": 0.9965,
+      "sourceTimeSeconds": 11.994,
+      "isCenter": false
+    },
+    {
+      "id": "pose_288",
+      "file": "poses/pose_288.webp",
+      "trackIndex": 288,
+      "direction": {
+        "x": 0.0428,
+        "y": -0.9991
+      },
+      "angleDeg": -87.55,
+      "strength": 0.9835,
+      "sourceTimeSeconds": 12.036,
+      "isCenter": false
+    },
+    {
+      "id": "pose_289",
+      "file": "poses/pose_289.webp",
+      "trackIndex": 289,
+      "direction": {
+        "x": 0.0945,
+        "y": -0.9955
+      },
+      "angleDeg": -84.58,
+      "strength": 0.9665,
+      "sourceTimeSeconds": 12.078,
+      "isCenter": false
+    },
+    {
+      "id": "pose_290",
+      "file": "poses/pose_290.webp",
+      "trackIndex": 290,
+      "direction": {
+        "x": 0.1476,
+        "y": -0.989
+      },
+      "angleDeg": -81.51,
+      "strength": 0.9522,
+      "sourceTimeSeconds": 12.119,
+      "isCenter": false
+    },
+    {
+      "id": "pose_291",
+      "file": "poses/pose_291.webp",
+      "trackIndex": 291,
+      "direction": {
+        "x": 0.2018,
+        "y": -0.9794
+      },
+      "angleDeg": -78.36,
+      "strength": 0.9407,
+      "sourceTimeSeconds": 12.161,
+      "isCenter": false
+    },
+    {
+      "id": "pose_292",
+      "file": "poses/pose_292.webp",
+      "trackIndex": 292,
+      "direction": {
+        "x": 0.2565,
+        "y": -0.9666
+      },
+      "angleDeg": -75.14,
+      "strength": 0.9321,
+      "sourceTimeSeconds": 12.203,
+      "isCenter": false
+    },
+    {
+      "id": "pose_293",
+      "file": "poses/pose_293.webp",
+      "trackIndex": 293,
+      "direction": {
+        "x": 0.3112,
+        "y": -0.9504
+      },
+      "angleDeg": -71.87,
+      "strength": 0.9265,
+      "sourceTimeSeconds": 12.245,
+      "isCenter": false
+    },
+    {
+      "id": "pose_294",
+      "file": "poses/pose_294.webp",
+      "trackIndex": 294,
+      "direction": {
+        "x": 0.3653,
+        "y": -0.9309
+      },
+      "angleDeg": -68.57,
+      "strength": 0.924,
+      "sourceTimeSeconds": 12.286,
+      "isCenter": false
+    },
+    {
+      "id": "pose_295",
+      "file": "poses/pose_295.webp",
+      "trackIndex": 295,
+      "direction": {
+        "x": 0.4184,
+        "y": -0.9083
+      },
+      "angleDeg": -65.27,
+      "strength": 0.9245,
+      "sourceTimeSeconds": 12.328,
+      "isCenter": false
+    },
+    {
+      "id": "pose_296",
+      "file": "poses/pose_296.webp",
+      "trackIndex": 296,
+      "direction": {
+        "x": 0.4698,
+        "y": -0.8828
+      },
+      "angleDeg": -61.98,
+      "strength": 0.9281,
+      "sourceTimeSeconds": 12.37,
+      "isCenter": false
+    },
+    {
+      "id": "pose_297",
+      "file": "poses/pose_297.webp",
+      "trackIndex": 297,
+      "direction": {
+        "x": 0.5192,
+        "y": -0.8547
+      },
+      "angleDeg": -58.72,
+      "strength": 0.9347,
+      "sourceTimeSeconds": 12.412,
+      "isCenter": false
+    },
+    {
+      "id": "pose_298",
+      "file": "poses/pose_298.webp",
+      "trackIndex": 298,
+      "direction": {
+        "x": 0.566,
+        "y": -0.8244
+      },
+      "angleDeg": -55.53,
+      "strength": 0.9443,
+      "sourceTimeSeconds": 12.454,
+      "isCenter": false
+    },
+    {
+      "id": "pose_299",
+      "file": "poses/pose_299.webp",
+      "trackIndex": 299,
+      "direction": {
+        "x": 0.6101,
+        "y": -0.7923
+      },
+      "angleDeg": -52.4,
+      "strength": 0.9568,
+      "sourceTimeSeconds": 12.495,
+      "isCenter": false
+    },
+    {
+      "id": "pose_300",
+      "file": "poses/pose_300.webp",
+      "trackIndex": 300,
+      "direction": {
+        "x": 0.6512,
+        "y": -0.7589
+      },
+      "angleDeg": -49.37,
+      "strength": 0.972,
+      "sourceTimeSeconds": 12.537,
+      "isCenter": false
+    },
+    {
+      "id": "pose_301",
+      "file": "poses/pose_301.webp",
+      "trackIndex": 301,
+      "direction": {
+        "x": 0.6892,
+        "y": -0.7246
+      },
+      "angleDeg": -46.43,
+      "strength": 0.9899,
+      "sourceTimeSeconds": 12.579,
+      "isCenter": false
+    },
+    {
+      "id": "pose_302",
+      "file": "poses/pose_302.webp",
+      "trackIndex": 302,
+      "direction": {
+        "x": 0.7071,
+        "y": -0.7071
+      },
+      "angleDeg": -45.0,
+      "strength": 0.9825,
+      "sourceTimeSeconds": 12.621,
+      "isCenter": false
+    },
+    {
+      "id": "pose_303",
+      "file": "poses/pose_303.webp",
+      "trackIndex": 303,
+      "direction": {
+        "x": 0.7071,
+        "y": -0.7071
+      },
+      "angleDeg": -45.0,
+      "strength": 0.9477,
+      "sourceTimeSeconds": 12.663,
+      "isCenter": false
+    },
+    {
+      "id": "pose_304",
+      "file": "poses/pose_304.webp",
+      "trackIndex": 304,
+      "direction": {
+        "x": 0.7071,
+        "y": -0.7071
+      },
+      "angleDeg": -45.0,
+      "strength": 0.9129,
+      "sourceTimeSeconds": 12.704,
+      "isCenter": false
+    },
+    {
+      "id": "pose_305",
+      "file": "poses/pose_305.webp",
+      "trackIndex": 305,
+      "direction": {
+        "x": 0.7071,
+        "y": -0.7071
+      },
+      "angleDeg": -45.0,
+      "strength": 0.8781,
+      "sourceTimeSeconds": 12.746,
+      "isCenter": false
+    },
+    {
+      "id": "pose_306",
+      "file": "poses/pose_306.webp",
+      "trackIndex": 306,
+      "direction": {
+        "x": 0.7071,
+        "y": -0.7071
+      },
+      "angleDeg": -45.0,
+      "strength": 0.8433,
+      "sourceTimeSeconds": 12.788,
+      "isCenter": false
+    },
+    {
+      "id": "pose_307",
+      "file": "poses/pose_307.webp",
+      "trackIndex": 307,
+      "direction": {
+        "x": 0.7071,
+        "y": -0.7071
+      },
+      "angleDeg": -45.0,
+      "strength": 0.8084,
+      "sourceTimeSeconds": 12.83,
+      "isCenter": false
+    },
+    {
+      "id": "pose_308",
+      "file": "poses/pose_308.webp",
+      "trackIndex": 308,
+      "direction": {
+        "x": 0.7071,
+        "y": -0.7071
+      },
+      "angleDeg": -45.0,
+      "strength": 0.7736,
+      "sourceTimeSeconds": 12.872,
+      "isCenter": false
+    },
+    {
+      "id": "pose_309",
+      "file": "poses/pose_309.webp",
+      "trackIndex": 309,
+      "direction": {
+        "x": 0.7071,
+        "y": -0.7071
+      },
+      "angleDeg": -45.0,
+      "strength": 0.7388,
+      "sourceTimeSeconds": 12.913,
+      "isCenter": false
+    },
+    {
+      "id": "pose_310",
+      "file": "poses/pose_310.webp",
+      "trackIndex": 310,
+      "direction": {
+        "x": 0.7071,
+        "y": -0.7071
+      },
+      "angleDeg": -45.0,
+      "strength": 0.704,
+      "sourceTimeSeconds": 12.955,
+      "isCenter": false
+    },
+    {
+      "id": "pose_311",
+      "file": "poses/pose_311.webp",
+      "trackIndex": 311,
+      "direction": {
+        "x": 0.7071,
+        "y": -0.7071
+      },
+      "angleDeg": -45.0,
+      "strength": 0.6691,
+      "sourceTimeSeconds": 12.997,
+      "isCenter": false
+    },
+    {
+      "id": "pose_312",
+      "file": "poses/pose_312.webp",
+      "trackIndex": 312,
+      "direction": {
+        "x": 0.7071,
+        "y": -0.7071
+      },
+      "angleDeg": -45.0,
+      "strength": 0.6343,
+      "sourceTimeSeconds": 13.039,
+      "isCenter": false
+    },
+    {
+      "id": "pose_313",
+      "file": "poses/pose_313.webp",
+      "trackIndex": 313,
+      "direction": {
+        "x": 0.7071,
+        "y": -0.7071
+      },
+      "angleDeg": -45.0,
+      "strength": 0.5995,
+      "sourceTimeSeconds": 13.08,
+      "isCenter": false
+    },
+    {
+      "id": "pose_314",
+      "file": "poses/pose_314.webp",
+      "trackIndex": 314,
+      "direction": {
+        "x": 0.7071,
+        "y": -0.7071
+      },
+      "angleDeg": -45.0,
+      "strength": 0.5647,
+      "sourceTimeSeconds": 13.122,
+      "isCenter": false
+    },
+    {
+      "id": "pose_315",
+      "file": "poses/pose_315.webp",
+      "trackIndex": 315,
+      "direction": {
+        "x": 0.7071,
+        "y": -0.7071
+      },
+      "angleDeg": -45.0,
+      "strength": 0.5299,
+      "sourceTimeSeconds": 13.164,
+      "isCenter": false
+    },
+    {
+      "id": "pose_316",
+      "file": "poses/pose_316.webp",
+      "trackIndex": 316,
+      "direction": {
+        "x": 0.7071,
+        "y": -0.7071
+      },
+      "angleDeg": -45.0,
+      "strength": 0.495,
+      "sourceTimeSeconds": 13.206,
+      "isCenter": false
+    },
+    {
+      "id": "pose_317",
+      "file": "poses/pose_317.webp",
+      "trackIndex": 317,
+      "direction": {
+        "x": 0.7071,
+        "y": -0.7071
+      },
+      "angleDeg": -45.0,
+      "strength": 0.4602,
+      "sourceTimeSeconds": 13.248,
+      "isCenter": false
+    },
+    {
+      "id": "pose_318",
+      "file": "poses/pose_318.webp",
+      "trackIndex": 318,
+      "direction": {
+        "x": 0.7071,
+        "y": -0.7071
+      },
+      "angleDeg": -45.0,
+      "strength": 0.4254,
+      "sourceTimeSeconds": 13.289,
+      "isCenter": false
+    },
+    {
+      "id": "pose_319",
+      "file": "poses/pose_319.webp",
+      "trackIndex": 319,
+      "direction": {
+        "x": 0.7071,
+        "y": -0.7071
+      },
+      "angleDeg": -45.0,
+      "strength": 0.3906,
+      "sourceTimeSeconds": 13.331,
+      "isCenter": false
+    },
+    {
+      "id": "pose_320",
+      "file": "poses/pose_320.webp",
+      "trackIndex": 320,
+      "direction": {
+        "x": 0.7071,
+        "y": -0.7071
+      },
+      "angleDeg": -45.0,
+      "strength": 0.3558,
+      "sourceTimeSeconds": 13.373,
+      "isCenter": false
+    },
+    {
+      "id": "pose_321",
+      "file": "poses/pose_321.webp",
+      "trackIndex": 321,
+      "direction": {
+        "x": 0.7071,
+        "y": -0.7071
+      },
+      "angleDeg": -45.0,
+      "strength": 0.3209,
+      "sourceTimeSeconds": 13.415,
+      "isCenter": false
+    },
+    {
+      "id": "pose_322",
+      "file": "poses/pose_322.webp",
+      "trackIndex": 322,
+      "direction": {
+        "x": 0.7071,
+        "y": -0.7071
+      },
+      "angleDeg": -45.0,
+      "strength": 0.2861,
+      "sourceTimeSeconds": 13.457,
+      "isCenter": false
+    },
+    {
+      "id": "pose_323",
+      "file": "poses/pose_323.webp",
+      "trackIndex": 323,
+      "direction": {
+        "x": 0.7071,
+        "y": -0.7071
+      },
+      "angleDeg": -45.0,
+      "strength": 0.2513,
+      "sourceTimeSeconds": 13.498,
+      "isCenter": false
+    },
+    {
+      "id": "pose_324",
+      "file": "poses/pose_324.webp",
+      "trackIndex": 324,
+      "direction": {
+        "x": 0.7071,
+        "y": -0.7071
+      },
+      "angleDeg": -45.0,
+      "strength": 0.2165,
+      "sourceTimeSeconds": 13.54,
+      "isCenter": false
+    },
+    {
+      "id": "pose_325",
+      "file": "poses/pose_325.webp",
+      "trackIndex": 325,
+      "direction": {
+        "x": 0.7071,
+        "y": -0.7071
+      },
+      "angleDeg": -45.0,
+      "strength": 0.1817,
+      "sourceTimeSeconds": 13.582,
+      "isCenter": false
+    },
+    {
+      "id": "pose_326",
+      "file": "poses/pose_326.webp",
+      "trackIndex": 326,
+      "direction": {
+        "x": 0.7071,
+        "y": -0.7071
+      },
+      "angleDeg": -45.0,
+      "strength": 0.1468,
+      "sourceTimeSeconds": 13.624,
+      "isCenter": true
+    },
+    {
+      "id": "pose_327",
+      "file": "poses/pose_327.webp",
+      "trackIndex": 327,
+      "direction": {
+        "x": 0.7071,
+        "y": -0.7071
+      },
+      "angleDeg": -45.0,
+      "strength": 0.112,
+      "sourceTimeSeconds": 13.666,
+      "isCenter": true
+    },
+    {
+      "id": "pose_328",
+      "file": "poses/pose_328.webp",
+      "trackIndex": 328,
+      "direction": {
+        "x": 0.7071,
+        "y": -0.7071
+      },
+      "angleDeg": -45.0,
+      "strength": 0.0772,
+      "sourceTimeSeconds": 13.707,
+      "isCenter": true
+    },
+    {
+      "id": "pose_329",
+      "file": "poses/pose_329.webp",
+      "trackIndex": 329,
+      "direction": {
+        "x": 0.7071,
+        "y": -0.7071
+      },
+      "angleDeg": -45.0,
+      "strength": 0.0424,
+      "sourceTimeSeconds": 13.749,
+      "isCenter": true
+    },
+    {
+      "id": "pose_330",
+      "file": "poses/pose_330.webp",
+      "trackIndex": 330,
+      "direction": {
+        "x": 0.7071,
+        "y": -0.7071
+      },
+      "angleDeg": -45.0,
+      "strength": 0.0076,
+      "sourceTimeSeconds": 13.791,
+      "isCenter": true
+    },
+    {
+      "id": "pose_331",
+      "file": "poses/pose_331.webp",
+      "trackIndex": 331,
+      "direction": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "angleDeg": null,
+      "strength": 0.0,
+      "sourceTimeSeconds": 13.833,
+      "isCenter": true
+    },
+    {
+      "id": "pose_332",
+      "file": "poses/pose_332.webp",
+      "trackIndex": 332,
+      "direction": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "angleDeg": null,
+      "strength": 0.0,
+      "sourceTimeSeconds": 13.875,
+      "isCenter": true
+    },
+    {
+      "id": "pose_333",
+      "file": "poses/pose_333.webp",
+      "trackIndex": 333,
+      "direction": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "angleDeg": null,
+      "strength": 0.0,
+      "sourceTimeSeconds": 13.916,
+      "isCenter": true
+    },
+    {
+      "id": "pose_334",
+      "file": "poses/pose_334.webp",
+      "trackIndex": 334,
+      "direction": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "angleDeg": null,
+      "strength": 0.0,
+      "sourceTimeSeconds": 13.958,
+      "isCenter": true
+    },
+    {
+      "id": "pose_335",
+      "file": "poses/pose_335.webp",
+      "trackIndex": 335,
+      "direction": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "angleDeg": null,
+      "strength": 0.0,
+      "sourceTimeSeconds": 14.0,
+      "isCenter": true
+    },
+    {
+      "id": "pose_336",
+      "file": "poses/pose_336.webp",
+      "trackIndex": 336,
+      "direction": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "angleDeg": null,
+      "strength": 0.0,
+      "sourceTimeSeconds": 14.041,
+      "isCenter": true
+    }
+  ],
+  "sourceVideo": "/Users/xpeng/Downloads/20260601_video_基于输入照片中的同一只猫，生成_132044_1.mp4"
+}
