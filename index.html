@@ -192,6 +192,7 @@
 
     let config = null;
     let images = new Map();
+    let loadedPoseIds = new Set();
     let defaultPose = null;
     let pointer = { x: window.innerWidth / 2, y: window.innerHeight / 2 - 180 };
     let pointerMotion = {
@@ -349,6 +350,31 @@
       return { pose: best, delta: bestDelta };
     }
 
+    function isPoseImageReady(pose) {
+      const img = images.get(pose?.id);
+      if (!img) return false;
+      if (img.complete && img.naturalWidth > 0) {
+        loadedPoseIds.add(pose.id);
+      }
+      return loadedPoseIds.has(pose.id);
+    }
+
+    function nearestLoadedPoseForTime(sourceTime, fallbackPose) {
+      let best = isPoseImageReady(fallbackPose) ? fallbackPose : null;
+      let bestDelta = best ? Math.abs(best.sourceTimeSeconds - sourceTime) : Number.POSITIVE_INFINITY;
+
+      for (const pose of config.poses) {
+        if (!isPoseImageReady(pose)) continue;
+        const delta = Math.abs(pose.sourceTimeSeconds - sourceTime);
+        if (delta < bestDelta) {
+          best = pose;
+          bestDelta = delta;
+        }
+      }
+
+      return best ?? fallbackPose ?? defaultPose;
+    }
+
     function updatePointerState(now) {
       const idleMs = now - pointerMotion.lastMoveAt;
       const decay = idleMs > 40 ? 0.86 : 0.96;
@@ -412,7 +438,11 @@
         smooth.time += (targetTime - smooth.time) * TIME_SMOOTHING;
       }
 
-      const targetPose = nearestPoseForTime(smooth.time).pose;
+      const desiredPose = nearestPoseForTime(smooth.time).pose;
+      const targetPose = isPoseImageReady(desiredPose)
+        ? desiredPose
+        : nearestLoadedPoseForTime(smooth.time, currentPose ?? defaultPose);
+      const loadingSuffix = targetPose.id === desiredPose.id ? "" : " loading";
 
       if (!currentPose || (targetPose.id !== currentPose.id && canSwitch)) {
         currentPose = targetPose;
@@ -421,7 +451,7 @@
 
       return {
         active: currentPose,
-        debug: `${currentPose.id.replace("pose_", "#")} smooth ${FRAME_HOLD_MS}ms seg ${currentTrackSegment ?? "-"}`,
+        debug: `${currentPose.id.replace("pose_", "#")} smooth ${FRAME_HOLD_MS}ms seg ${currentTrackSegment ?? "-"}${loadingSuffix}`,
         targetTime
       };
     }
@@ -489,11 +519,18 @@
       for (const pose of config.poses) {
         const img = document.createElement("img");
         img.alt = "";
-        img.src = `Assets/Cat/${pose.file}`;
         img.dataset.pose = pose.id;
+        img.decoding = "async";
         img.draggable = false;
+        img.loading = "eager";
+        img.onload = () => loadedPoseIds.add(pose.id);
+        img.onerror = () => loadedPoseIds.delete(pose.id);
+        if (pose.id === defaultPose.id) {
+          img.fetchPriority = "high";
+        }
         img.style.opacity = pose.id === defaultPose.id ? 1 : 0;
         img.style.display = pose.id === defaultPose.id ? "block" : "none";
+        img.src = `Assets/Cat/${pose.file}`;
         cat.appendChild(img);
         images.set(pose.id, img);
       }
@@ -538,6 +575,7 @@
       trackedTime: smooth.time.toFixed(3),
       lockedTrackSegment,
       fastPointerSpeed: FAST_POINTER_SPEED,
+      loadedCount: loadedPoseIds.size,
       visibleCount: [...document.querySelectorAll(".cat img")]
         .filter((img) => getComputedStyle(img).display !== "none").length,
       visibleOpacity: [...document.querySelectorAll(".cat img")]
